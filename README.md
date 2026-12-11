@@ -22,7 +22,7 @@
 | 版本说明 | [Release Notes.md](Release%20Notes.md) · [CHANGELOG.md](CHANGELOG.md) |
 | 校验值 | 见 [SHA256SUMS](SHA256SUMS) 与 [version.json](version.json) |
 
-> 完整 SDK 压缩包约 **210 MiB**，包含嵌入式 Python 环境、上位机工具和固件镜像，因此作为 **GitHub Release 资源**发布，而不是直接提交进 Git 历史。这样可以保证 clone 轻量、历史干净，同时每个版本的文件都可直接下载和校验。
+> 完整 SDK 压缩包约 **210 MiB**，包含嵌入式 Python 环境、上位机工具和固件镜像，因此作为 **GitHub Release 资源**发布，而不是直接提交进 Git 历史。这样可以保证 clone 轻量、历史干净，每个版本的文件都能直接下载。
 
 ---
 
@@ -41,17 +41,29 @@
 
 ---
 
-## 30 秒上手
+## 快速上手
 
 1. 下载 [最新 Release 压缩包](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)；
-2. 用 [SHA256SUMS](SHA256SUMS) 校验文件完整性（Windows：`Get-FileHash -Algorithm SHA256 <文件>`）；
-3. 解压到**不含中文和空格**的路径，例如 `D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3`；
-4. 先读 `Software_Kit/01_Document/CN` 或 `EN` 中的 **Evaluation Quick Start Guide**；
-5. 安装 `Software_Kit/03_Tool/USB Serial Driver` 下的串口驱动，连接模块；
-6. 使用 `RadarDebugTool` 配置参数，使用 `RadarAnalysisTool` 观察点云；
-7. 开发代码从 `Software_Kit/02_SDK/psdf_sdk/project` 开始，API 详见 SDK 参考手册。
+2. 解压到**不含中文和空格**的路径，例如 `D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3`；
+3. 先读 `Software_Kit/01_Document/CN` 或 `EN` 中的 **Evaluation Quick Start Guide**；
+4. 安装 `Software_Kit/03_Tool/USB Serial Driver` 下的串口驱动，连接模块；
+5. 使用 `RadarDebugTool` 配置参数，使用 `RadarAnalysisTool` 观察点云；
+6. 开发代码从 `Software_Kit/02_SDK/psdf_sdk/project` 开始，API 详见 SDK 参考手册。
 
-详细步骤见 [快速开始](docs/QUICK_START.md)，压缩包目录说明见 [软件包结构](docs/PACKAGE_LAYOUT.md)。
+需要开发环境 IDE？见 [CDK 开发环境](docs/CDK_ENVIRONMENT.md)。详细步骤见 [快速开始](docs/QUICK_START.md)，压缩包目录说明见 [软件包结构](docs/PACKAGE_LAYOUT.md)。
+
+<details>
+<summary>校验下载文件是否完整（可选，量产或来源存疑时再做）</summary>
+
+普通用户下载后直接解压使用即可，无需校验。如果下载中途中断、文件来自第三方镜像，或量产环境需要留痕，可比对文件指纹确认与官方发布的一致：
+
+- 官方校验值：[SHA256SUMS](SHA256SUMS)、[version.json](version.json)
+- Windows PowerShell：`Get-FileHash -Algorithm SHA256 <文件名>`
+- Linux / macOS / Git Bash：`sha256sum <文件名>`
+
+把得到的结果与 SHA256SUMS 中的值比对，一致即说明文件完整未被改动。
+
+</details>
 
 ---
 
@@ -88,7 +100,7 @@
 
 ## 开发环境（CDK）
 
-SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** 打开编译。CDK 安装包约 1.58 GB（第三方 IDE），从官方下载页获取并校验 SHA-256 后安装，不随 SDK 源码包分发。详见 [docs/CDK_ENVIRONMENT.md](docs/CDK_ENVIRONMENT.md)。
+SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** 打开编译。CDK 安装包约 1.58 GB（第三方 IDE），从官方下载页获取后安装，不随 SDK 源码包分发。详见 [docs/CDK_ENVIRONMENT.md](docs/CDK_ENVIRONMENT.md)。
 
 ---
 
