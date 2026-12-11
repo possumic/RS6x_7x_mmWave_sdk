@@ -7,7 +7,7 @@
 
 正和微芯（Possumic）官方毫米波雷达 SDK 仓库：提供 RS6x / RS7x 系列芯片与模组的软件开发包、文档、工具、固件镜像和版本发布记录。
 
-[English README](README_EN.md) · [下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [快速开始](docs/QUICK_START.md) · [更新日志](CHANGELOG.md) · [发布与版本规范](docs/RELEASING.md)
+[English README](README_EN.md) · [下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK 开发环境](docs/CDK_ENVIRONMENT.md) · [快速开始](docs/QUICK_START.md) · [更新日志](CHANGELOG.md) · [发布与版本规范](docs/RELEASING.md)
 
 ---
 
@@ -71,6 +71,7 @@
 │   ├── PACKAGE_LAYOUT.md     # SDK 压缩包目录说明
 │   ├── SUPPORTED_DEVICES.md  # 芯片 / 模组支持矩阵
 │   ├── RELEASING.md          # 后续版本发布与更新规范
+│   ├── CDK_ENVIRONMENT.md     # CDK 开发环境获取与安装说明
 │   └── CONFIDENTIAL_RESOURCES.md # 受限资料申请说明
 └── .github/                  # Issue / PR 模板
 ```
@@ -82,6 +83,12 @@
 - `Software_Kit/02_SDK/psdf_sdk/`：SDK 源码、驱动、示例工程、AI Possumate 工具；
 - `Software_Kit/03_Tool/`：烧录工具、调试工具、分析工具、Host Sample、串口驱动；
 - `Software_Kit/04_Image/`：各模组、各应用场景的预编译固件镜像。
+
+---
+
+## 开发环境（CDK）
+
+SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** 打开编译。CDK 安装包约 1.58 GB（第三方 IDE），从官方下载页获取并校验 SHA-256 后安装，不随 SDK 源码包分发。详见 [docs/CDK_ENVIRONMENT.md](docs/CDK_ENVIRONMENT.md)。
 
 ---
 

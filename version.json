@@ -13,7 +13,19 @@
     "sha256": "029fed3f11e53eb12d3fcceeb063c0c43b35f5defa5527a56d73630bb894e276",
     "download_url": "https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip"
   },
+  "toolchain": {
+    "name": "C-Sky Development Kit (CDK)",
+    "version": "V2.24.11",
+    "build": "20250612-1933",
+    "vendor": "C-Sky (third-party IDE)",
+    "platform": "Windows",
+    "file_name": "cdk-windows-V2.24.11-20250612-1933.zip",
+    "size_bytes": 1656719000,
+    "sha256": "1da2d1d2e46547dc5ff332c395cef61f8adb64f8a3df04028cd95f1c24be585f",
+    "download_page": "https://www.possumic.com/en/download",
+    "doc": "docs/CDK_ENVIRONMENT.md"
+  },
   "supported_series": ["RS6130", "RS6240", "RS6241", "RS7241"],
   "documentation_languages": ["zh-CN", "en"],
-  "notes": "The full SDK package is distributed as a GitHub Release asset; only documentation and version metadata are tracked in Git."
+  "notes": "The full SDK package is distributed as a GitHub Release asset; only documentation and version metadata are tracked in Git. The CDK IDE is a third-party tool hosted on the official download page, not in this repository."
 }

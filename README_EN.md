@@ -6,7 +6,7 @@
 
 Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: software packages, documentation, tools, firmware images and release history.
 
-[中文 README](README.md) · [Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [Quick Start](docs/QUICK_START.md) · [Changelog](CHANGELOG.md) · [Release Policy](docs/RELEASING.md)
+[中文 README](README.md) · [Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK Environment](docs/CDK_ENVIRONMENT.md) · [Quick Start](docs/QUICK_START.md) · [Changelog](CHANGELOG.md) · [Release Policy](docs/RELEASING.md)
 
 ## Current release
 
@@ -31,11 +31,14 @@ The full SDK archive is distributed as a [GitHub Release](https://github.com/pos
 6. Configure the radar with RadarDebugTool and visualize points with RadarAnalysisTool.
 7. Start development from `Software_Kit/02_SDK/psdf_sdk/project`.
 
+To build the `.cdkproj` projects, install **C-Sky Development Kit (CDK) V2.24.11**. The ~1.58 GB installer is a third-party IDE distributed from the [official download page](https://www.possumic.com/en/download), not bundled with the SDK source package. See [docs/CDK_ENVIRONMENT.md](docs/CDK_ENVIRONMENT.md).
+
 See [Quick Start](docs/QUICK_START.md) and [Package Layout](docs/PACKAGE_LAYOUT.md) for details.
 
 ## Repository guide
 
 - [Supported devices](docs/SUPPORTED_DEVICES.md)
+- [CDK development environment](docs/CDK_ENVIRONMENT.md)
 - [Release and versioning policy](docs/RELEASING.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
@@ -46,8 +49,6 @@ See [Quick Start](docs/QUICK_START.md) and [Package Layout](docs/PACKAGE_LAYOUT.
 Structure clearance files, radome design guides, production test guides and the production test tool are NDA-restricted and are **not available from this public repository or public Releases**. NDA partners may request access through the official business channel:
 
 - Business email: **sales@possumic.com**
-- Contact form: <https://www.possumic.com/en/contact#ct15>
-
 - Contact form: <https://www.possumic.com/en/contact#ct15>
 
 See [docs/CONFIDENTIAL_RESOURCES.md](docs/CONFIDENTIAL_RESOURCES.md) for details.
