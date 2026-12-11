@@ -70,7 +70,8 @@
 │   ├── QUICK_START.md        # 快速开始
 │   ├── PACKAGE_LAYOUT.md     # SDK 压缩包目录说明
 │   ├── SUPPORTED_DEVICES.md  # 芯片 / 模组支持矩阵
-│   └── RELEASING.md          # 后续版本发布与更新规范
+│   ├── RELEASING.md          # 后续版本发布与更新规范
+│   └── CONFIDENTIAL_RESOURCES.md # 受限资料申请说明
 └── .github/                  # Issue / PR 模板
 ```
 
@@ -91,6 +92,17 @@
 - 新版本发布后，README 顶部版本徽章、`CHANGELOG.md`、`version.json` 和 `SHA256SUMS` 会同步更新；
 - 旧版本 Release 会保留，并在说明中标注是否仍受支持；
 - 建议通过 [Releases 页面](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases) 或 Watch → Releases 订阅更新。
+
+---
+
+## 受限资料（Partner Resources）
+
+结构 clearance 模型、天线罩设计指南、量产测试指南和产测工具属于 NDA 受控资料，**不在公开仓库或公开 Release 中提供下载**。已签署 NDA 的客户/合作伙伴请通过官方商务渠道申请访问权限：
+
+- 商务邮箱：**sales@possumic.com**
+- 官网表单：<https://www.possumic.com/en/contact#ct15>
+
+详情见 [docs/CONFIDENTIAL_RESOURCES.md](docs/CONFIDENTIAL_RESOURCES.md)。
 
 ---
 

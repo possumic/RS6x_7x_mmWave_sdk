@@ -41,6 +41,17 @@ See [Quick Start](docs/QUICK_START.md) and [Package Layout](docs/PACKAGE_LAYOUT.
 - [Security policy](SECURITY.md)
 - [Product portal](https://www.possumic.com/en/product)
 
+## Partner resources
+
+Structure clearance files, radome design guides, production test guides and the production test tool are NDA-restricted and are **not available from this public repository or public Releases**. NDA partners may request access through the official business channel:
+
+- Business email: **sales@possumic.com**
+- Contact form: <https://www.possumic.com/en/contact#ct15>
+
+- Contact form: <https://www.possumic.com/en/contact#ct15>
+
+See [docs/CONFIDENTIAL_RESOURCES.md](docs/CONFIDENTIAL_RESOURCES.md) for details.
+
 ## License
 
 [MIT](LICENSE). Third-party tools, PDF documents and firmware images are governed by the notices included in the release package.
