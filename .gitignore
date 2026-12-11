@@ -1,0 +1,22 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Build output
+build/
+dist/
+out/
+*.o
+*.obj
+*.log
+*.pyc
+__pycache__/
+
+# Local SDK extraction (release assets are downloaded, not committed)
+RS6x_7x_mmWave_sdk_V*/
+Software_Kit/
+Hardware_Kit/

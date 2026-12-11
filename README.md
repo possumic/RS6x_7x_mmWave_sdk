@@ -1,0 +1,108 @@
+# RS6x_7x mmWave SDK
+
+![version](https://img.shields.io/badge/SDK-v2.1.3-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey)
+![language](https://img.shields.io/badge/docs-中文%20%7C%20English-orange)
+
+正和微芯（Possumic）官方毫米波雷达 SDK 仓库：提供 RS6x / RS7x 系列芯片与模组的软件开发包、文档、工具、固件镜像和版本发布记录。
+
+[English README](README_EN.md) · [下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [快速开始](docs/QUICK_START.md) · [更新日志](CHANGELOG.md) · [发布与版本规范](docs/RELEASING.md)
+
+---
+
+## 当前版本
+
+| 项目 | 内容 |
+| --- | --- |
+| SDK 版本 | **V2.1.3** |
+| 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0` |
+| 发布日期 | 2026-12-11 |
+| 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
+| 版本说明 | [Release Notes.md](Release%20Notes.md) · [CHANGELOG.md](CHANGELOG.md) |
+| 校验值 | 见 [SHA256SUMS](SHA256SUMS) 与 [version.json](version.json) |
+
+> 完整 SDK 压缩包约 **210 MiB**，包含嵌入式 Python 环境、上位机工具和固件镜像，因此作为 **GitHub Release 资源**发布，而不是直接提交进 Git 历史。这样可以保证 clone 轻量、历史干净，同时每个版本的文件都可直接下载和校验。
+
+---
+
+## 支持范围
+
+本 SDK 覆盖以下芯片系列及对应模组/开发板（以发布包内最新数据手册为准）：
+
+| 芯片系列 | 代表模组 | 开发板 / 评估板 | 相关说明 |
+| --- | --- | --- | --- |
+| RS6130 | MRS6130-P1806、MRS6130-P1812 | MRS6130-AIP-DEV-V1 | 快速入门、硬件设计、数据手册 |
+| RS6240 | MRS6240-P2512 | MRS6240-AIP-DEV-V1 | 支持点云处理与评估工具 |
+| RS6241 | MRS6241-P2828-M62、MRS6241-P2840-M81 | MRSx241-DEV-V1 | 支持 AB 帧配置与避障示例 |
+| RS7241 | MRS7241-P2840-M81 | — | 支持 AB 帧、避障示例、Linux Host Sample |
+
+完整清单和文档索引见 [docs/SUPPORTED_DEVICES.md](docs/SUPPORTED_DEVICES.md)。
+
+---
+
+## 30 秒上手
+
+1. 下载 [最新 Release 压缩包](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)；
+2. 用 [SHA256SUMS](SHA256SUMS) 校验文件完整性（Windows：`Get-FileHash -Algorithm SHA256 <文件>`）；
+3. 解压到**不含中文和空格**的路径，例如 `D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3`；
+4. 先读 `Software_Kit/01_Document/CN` 或 `EN` 中的 **Evaluation Quick Start Guide**；
+5. 安装 `Software_Kit/03_Tool/USB Serial Driver` 下的串口驱动，连接模块；
+6. 使用 `RadarDebugTool` 配置参数，使用 `RadarAnalysisTool` 观察点云；
+7. 开发代码从 `Software_Kit/02_SDK/psdf_sdk/project` 开始，API 详见 SDK 参考手册。
+
+详细步骤见 [快速开始](docs/QUICK_START.md)，压缩包目录说明见 [软件包结构](docs/PACKAGE_LAYOUT.md)。
+
+---
+
+## 这个仓库里有什么
+
+```text
+.
+├── README.md                 # 项目主页（中文）
+├── README_EN.md              # 项目主页（英文）
+├── CHANGELOG.md              # 面向用户的版本变更摘要
+├── Release Notes.md          # 官方原始发布说明
+├── LICENSE                   # MIT License
+├── SHA256SUMS                # 发布包校验值
+├── version.json              # 机器可读的版本元数据
+├── docs/
+│   ├── QUICK_START.md        # 快速开始
+│   ├── PACKAGE_LAYOUT.md     # SDK 压缩包目录说明
+│   ├── SUPPORTED_DEVICES.md  # 芯片 / 模组支持矩阵
+│   └── RELEASING.md          # 后续版本发布与更新规范
+└── .github/                  # Issue / PR 模板
+```
+
+完整 SDK 在 [Releases](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases) 页面下载，包含：
+
+- `Hardware_Kit/`：硬件设计资料、原理图/PCB 指南、模组数据手册；
+- `Software_Kit/01_Document/`：中英文 SDK、HIF、雷达算法与工具手册；
+- `Software_Kit/02_SDK/psdf_sdk/`：SDK 源码、驱动、示例工程、AI Possumate 工具；
+- `Software_Kit/03_Tool/`：烧录工具、调试工具、分析工具、Host Sample、串口驱动；
+- `Software_Kit/04_Image/`：各模组、各应用场景的预编译固件镜像。
+
+---
+
+## 版本与更新
+
+版本规则：`vMAJOR.MINOR.PATCH`，与发布包内 `Vx.y.z_R..._M...` 标识对应。标签一经发布不再修改；修复问题请发布新的 patch 版本。详见 [发布与版本规范](docs/RELEASING.md)。
+
+- 新版本发布后，README 顶部版本徽章、`CHANGELOG.md`、`version.json` 和 `SHA256SUMS` 会同步更新；
+- 旧版本 Release 会保留，并在说明中标注是否仍受支持；
+- 建议通过 [Releases 页面](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases) 或 Watch → Releases 订阅更新。
+
+---
+
+## 获取帮助与贡献
+
+- 使用问题、Bug 和文档纠错请提交 [Issue](https://github.com/possumic/RS6x_7x_mmWave_sdk/issues)，并附上 SDK 版本、芯片型号、工具版本、操作系统和日志；
+- 文档改进和示例补充欢迎提交 Pull Request，详见 [CONTRIBUTING.md](CONTRIBUTING.md)；
+- 安全相关问题请勿公开 Issue，参见 [SECURITY.md](SECURITY.md)；
+- 产品资料与技术支持入口：[possumic.com](https://www.possumic.com/)。
+
+---
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。第三方工具、PDF 文档和固件镜像的许可以发布包内各自声明为准。
