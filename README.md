@@ -10,7 +10,7 @@
 
 Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: software packages, documentation, tools, firmware images and release history.
 
-[中文](#中文) · [Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK Environment](docs/CDK_ENVIRONMENT_EN.md) · [Quick Start](docs/QUICK_START_EN.md) · [Changelog](CHANGELOG.md) · [Release Policy](docs/RELEASING_EN.md)
+[中文](#中文) · [Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK Environment](docs/CDK_ENVIRONMENT_EN.md) · [Quick Start](docs/QUICK_START_EN.md) · [Changelog](docs/CHANGELOG.md) · [Release Policy](docs/RELEASING_EN.md)
 
 ## Current release
 
@@ -20,7 +20,7 @@ Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: so
 | Internal ID | `V2.1.3_R0.0_M0.0.0.0` |
 | Released | 2026-12-11 |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
-| Release notes | [Release notes](docs/RELEASE_NOTES.md#english) · [CHANGELOG.md](CHANGELOG.md) |
+| Release notes | [Release notes](docs/RELEASE_NOTES.md#english) · [CHANGELOG.md](docs/CHANGELOG.md) |
 | Checksum | [SHA256SUMS](SHA256SUMS) · [version.json](version.json) |
 
 The full SDK is available as an unpacked snapshot in [`sdk/V2.1.3/`](sdk/V2.1.3/) and as a [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) ZIP. The Release ZIP remains the fastest way to download a complete copy; the in-repo snapshot lets you browse and diff SDK files directly on GitHub.
@@ -56,9 +56,9 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 - [CDK development environment](docs/CDK_ENVIRONMENT_EN.md)
 - [Release and versioning policy](docs/RELEASING_EN.md)
 - [Release notes](docs/RELEASE_NOTES.md)
-- [Contributing](CONTRIBUTING.md)
-- [Code of conduct](CODE_OF_CONDUCT.md)
-- [Security policy](SECURITY.md)
+- [Contributing](docs/CONTRIBUTING.md)
+- [Code of conduct](docs/CODE_OF_CONDUCT.md)
+- [Security policy](docs/SECURITY.md)
 - [Product portal](https://www.possumic.com/en/product)
 
 ## Partner resources
@@ -85,7 +85,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 正和微芯（Possumic）官方毫米波雷达 SDK 仓库：提供 RS6x / RS7x 系列芯片与模组的软件开发包、文档、工具、固件镜像和版本发布记录。
 
-[English](#english) · [下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK 开发环境](docs/CDK_ENVIRONMENT.md) · [快速开始](docs/QUICK_START.md) · [更新日志](CHANGELOG.md) · [发布与版本规范](docs/RELEASING.md)
+[English](#english) · [下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK 开发环境](docs/CDK_ENVIRONMENT.md) · [快速开始](docs/QUICK_START.md) · [更新日志](docs/CHANGELOG.md) · [发布与版本规范](docs/RELEASING.md)
 
 ---
 
@@ -97,7 +97,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0` |
 | 发布日期 | 2026-12-11 |
 | 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
-| 版本说明 | [版本说明](docs/RELEASE_NOTES.md) · [CHANGELOG.md](CHANGELOG.md) |
+| 版本说明 | [版本说明](docs/RELEASE_NOTES.md) · [CHANGELOG.md](docs/CHANGELOG.md) |
 | 校验值 | 见 [SHA256SUMS](SHA256SUMS) 与 [version.json](version.json) |
 
 > 完整 SDK 现同时提供仓库内解压快照 [`sdk/V2.1.3/`](sdk/V2.1.3/) 与 [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 压缩包。Release ZIP 仍适合快速下载完整包；仓库快照便于在 GitHub 上直接浏览、搜索和对比文件。
@@ -150,16 +150,16 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 ```text
 .
 ├── README.md                 # 项目主页（英文优先，含中文）
-├── CHANGELOG.md              # 面向用户的版本变更摘要
-├── CODE_OF_CONDUCT.md        # 行为准则（中英双语）
-├── CONTRIBUTING.md           # 贡献指南（中英双语）
-├── SECURITY.md               # 安全策略（中英双语）
 ├── LICENSE                   # MIT License
 ├── SHA256SUMS                # 发布包校验值
 ├── version.json              # 机器可读的版本元数据
 ├── sdk/
 │   └── V2.1.3/               # SDK 解压快照（硬件 / 源码 / 工具 / 固件）
 ├── docs/                     # 分类文档
+│   ├── CHANGELOG.md          # 版本变更摘要
+│   ├── CODE_OF_CONDUCT.md    # 行为准则（中英双语）
+│   ├── CONTRIBUTING.md       # 贡献指南（中英双语）
+│   ├── SECURITY.md           # 安全策略（中英双语）
 │   ├── QUICK_START.md        # 快速开始
 │   ├── PACKAGE_LAYOUT.md     # SDK 压缩包目录说明
 │   ├── RELEASE_NOTES.md      # 官方原始发布说明
@@ -210,8 +210,8 @@ SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** �
 ## 获取帮助与贡献
 
 - 使用问题、Bug 和文档纠错请提交 [Issue](https://github.com/possumic/RS6x_7x_mmWave_sdk/issues)，并附上 SDK 版本、芯片型号、工具版本、操作系统和日志；
-- 文档改进和示例补充欢迎提交 Pull Request，详见 [CONTRIBUTING.md](CONTRIBUTING.md)；
-- 安全相关问题请勿公开 Issue，参见 [SECURITY.md](SECURITY.md)；
+- 文档改进和示例补充欢迎提交 Pull Request，详见 [CONTRIBUTING.md](docs/CONTRIBUTING.md)；
+- 安全相关问题请勿公开 Issue，参见 [SECURITY.md](docs/SECURITY.md)；
 - 产品资料与技术支持入口：[possumic.com](https://www.possumic.com/)。
 
 ---

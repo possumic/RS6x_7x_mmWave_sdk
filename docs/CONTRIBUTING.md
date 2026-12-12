@@ -4,7 +4,7 @@
 
 Thank you for helping improve the RS6x_7x mmWave SDK.
 
-This repository tracks documentation, version metadata and an unpacked SDK snapshot under [`sdk/V2.1.3/`](sdk/V2.1.3/); the official ZIP archive is distributed through [GitHub Releases](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases). See [PACKAGE_LAYOUT_EN.md](docs/PACKAGE_LAYOUT_EN.md) for details. Source code, tools and firmware images are released as binary packages, and source-level changes are reviewed internally by Possumic before release. Community contributions focus on documentation, examples and issue reports.
+This repository tracks documentation, version metadata and an unpacked SDK snapshot under [`sdk/V2.1.3/`](../sdk/V2.1.3/); the official ZIP archive is distributed through [GitHub Releases](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases). See [PACKAGE_LAYOUT_EN.md](PACKAGE_LAYOUT_EN.md) for details. Source code, tools and firmware images are released as binary packages, and source-level changes are reviewed internally by Possumic before release. Community contributions focus on documentation, examples and issue reports.
 
 ## Reporting an issue
 
@@ -49,7 +49,7 @@ Product information and business/technical support: [possumic.com](https://www.p
 
 感谢你帮助改进 RS6x_7x mmWave SDK 的文档和使用体验。
 
-本仓库以**文档、版本元数据和支持信息**为主，并在 [`sdk/V2.1.3/`](sdk/V2.1.3/) 提供解压后的 SDK 快照；官方 ZIP 发布包随 GitHub Release 发布。源码类变更由正和微芯内部评审后统一发布，社区贡献优先接收文档纠错、使用示例、FAQ 和问题报告。
+本仓库以**文档、版本元数据和支持信息**为主，并在 [`sdk/V2.1.3/`](../sdk/V2.1.3/) 提供解压后的 SDK 快照；官方 ZIP 发布包随 GitHub Release 发布。源码类变更由正和微芯内部评审后统一发布，社区贡献优先接收文档纠错、使用示例、FAQ 和问题报告。
 
 ### 提交 Issue
 

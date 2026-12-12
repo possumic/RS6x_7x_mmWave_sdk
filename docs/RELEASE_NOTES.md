@@ -1,6 +1,6 @@
 # Release Notes / 版本说明
 
-> 本文件保留官方原始发布说明，按版本与类别重新排版。简明变更摘要见 [CHANGELOG.md](../CHANGELOG.md)，项目主页见 [README.md](../README.md)。
+> 本文件保留官方原始发布说明，按版本与类别重新排版。简明变更摘要见 [CHANGELOG.md](CHANGELOG.md)，项目主页见 [README.md](../README.md)。
 
 > **关于受限资料**：文中出现的量产测试指南、产测工具等名称仅用于说明版本变更。这些文件属于 NDA 受控资料，**不随公开 SDK 包分发**，申请方式见 [CONFIDENTIAL_RESOURCES.md](CONFIDENTIAL_RESOURCES.md)。
 
@@ -13,7 +13,7 @@
 | 发布日期 | 2026-12-11 |
 | 发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | SHA-256 | `029fed3f11e53eb12d3fcceeb063c0c43b35f5defa5527a56d73630bb894e276` |
-| 变更摘要 | [CHANGELOG.md](../CHANGELOG.md) |
+| 变更摘要 | [CHANGELOG.md](CHANGELOG.md) |
 | 版本规范 | [RELEASING.md](RELEASING.md) |
 
 ---

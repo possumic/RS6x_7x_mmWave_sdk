@@ -63,7 +63,7 @@ Choose a getting-started guide based on your goal (all are under `Software_Kit/0
 1. Extract and run the debug tool in `Software_Kit/03_Tool/RadarDebugTool/RadarDebugTool_V1.0.2.4.7z`, then select the target platform (RS6130 / RS6240 / RS6241 / RS7241) and serial port;
 2. Load the parameter configuration for the target application, send it and start detection;
 3. Extract and run the analysis tool for your language under `Software_Kit/03_Tool/RadarAnalysisTool/` to view point clouds and target output;
-4. If a frame period that is too short causes "incomplete data length", increase the frame period (see known issues in [CHANGELOG.md](../CHANGELOG.md)).
+4. If a frame period that is too short causes "incomplete data length", increase the frame period (see known issues in [CHANGELOG.md](CHANGELOG.md)).
 
 ## 7. Develop and flash
 

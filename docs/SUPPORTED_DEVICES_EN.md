@@ -46,4 +46,4 @@ When upgrading from an older version, check the following:
 4. Whether API changes (such as CAN Driver, GPADC Driver and the HIF extension header) affect existing projects;
 5. Whether the production test flow is affected by the efuse and angle calibration fixes.
 
-For more background, see [CHANGELOG.md](../CHANGELOG.md) and the [release and versioning policy](RELEASING_EN.md).
+For more background, see [CHANGELOG.md](CHANGELOG.md) and the [release and versioning policy](RELEASING_EN.md).

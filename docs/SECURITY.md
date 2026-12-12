@@ -27,7 +27,7 @@ We will assess the impact after confirming the issue and publish a note in the f
 
 ## Archive integrity
 
-Every SDK release includes `SHA256SUMS`. Verify the hash after downloading and avoid archives from unknown sources. See [QUICK_START_EN.md](docs/QUICK_START_EN.md) for verification instructions.
+Every SDK release includes `SHA256SUMS`. Verify the hash after downloading and avoid archives from unknown sources. See [QUICK_START_EN.md](QUICK_START_EN.md) for verification instructions.
 
 ---
 
@@ -58,4 +58,4 @@ Every SDK release includes `SHA256SUMS`. Verify the hash after downloading and a
 
 ### 发布包完整性
 
-每次 SDK 发布都附带 `SHA256SUMS`。下载后请校验哈希值，避免使用来源不明的压缩包。校验方法见 [QUICK_START.md](docs/QUICK_START.md)。
+每次 SDK 发布都附带 `SHA256SUMS`。下载后请校验哈希值，避免使用来源不明的压缩包。校验方法见 [QUICK_START.md](QUICK_START.md)。

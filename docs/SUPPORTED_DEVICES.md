@@ -46,4 +46,4 @@
 4. API 变更（如 CAN Driver、GPADC Driver、HIF 扩展头）是否影响现有工程；
 5. 产测流程是否受 efuse 与角度校准相关修复影响。
 
-更多背景见 [CHANGELOG.md](../CHANGELOG.md) 与 [发布与版本规范](RELEASING.md)。
+更多背景见 [CHANGELOG.md](CHANGELOG.md) 与 [发布与版本规范](RELEASING.md)。
