@@ -41,5 +41,3 @@ After confirmation by the business and technical teams, access to the private re
 
 - [Public SDK download](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)
 - [Quick start](QUICK_START_EN.md)
-- [Contributing](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)

@@ -56,9 +56,7 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 - [CDK development environment](docs/CDK_ENVIRONMENT_EN.md)
 - [Release and versioning policy](docs/RELEASING_EN.md)
 - [Release notes](docs/RELEASE_NOTES.md)
-- [Contributing](docs/CONTRIBUTING.md)
 - [Code of conduct](docs/CODE_OF_CONDUCT.md)
-- [Security policy](docs/SECURITY.md)
 - [Product portal](https://www.possumic.com/en/product)
 
 ## Partner resources
@@ -159,8 +157,6 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 ├── docs/                     # 分类文档
 │   ├── CHANGELOG.md          # 版本变更摘要
 │   ├── CODE_OF_CONDUCT.md    # 行为准则（中英双语）
-│   ├── CONTRIBUTING.md       # 贡献指南（中英双语）
-│   ├── SECURITY.md           # 安全策略（中英双语）
 │   ├── QUICK_START.md        # 快速开始
 │   ├── PACKAGE_LAYOUT.md     # SDK 压缩包目录说明
 │   ├── RELEASE_NOTES.md      # 官方原始发布说明
@@ -211,8 +207,8 @@ SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** �
 ## 获取帮助与贡献
 
 - 使用问题、Bug 和文档纠错请提交 [Issue](https://github.com/possumic/RS6x_7x_mmWave_sdk/issues)，并附上 SDK 版本、芯片型号、工具版本、操作系统和日志；
-- 文档改进和示例补充欢迎提交 Pull Request，详见 [CONTRIBUTING.md](docs/CONTRIBUTING.md)；
-- 安全相关问题请勿公开 Issue，参见 [SECURITY.md](docs/SECURITY.md)；
+- 文档改进和示例补充欢迎提交 Pull Request；
+- 安全相关问题请勿公开 Issue，请通过 [possumic.com](https://www.possumic.com/) 官方渠道反馈；
 - 产品资料与技术支持入口：[possumic.com](https://www.possumic.com/)。
 
 ---
