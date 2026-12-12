@@ -8,7 +8,7 @@ For the complete, unabridged vendor notes, see [Release Notes](RELEASE_NOTES.md)
 
 Planned improvements to this repository and documentation. SDK changes will be listed here when the next release is prepared.
 
-## [2.1.3] - 2026-12-11
+## [2.1.3] - 2026-11-26
 
 Internal identifier: `V2.1.3_R0.0_M0.0.0.0`
 

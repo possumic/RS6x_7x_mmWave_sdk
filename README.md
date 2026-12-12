@@ -18,7 +18,7 @@ Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: so
 | --- | --- |
 | SDK version | **V2.1.3** |
 | Internal ID | `V2.1.3_R0.0_M0.0.0.0` |
-| Released | 2026-12-11 |
+| Released | 2026-11-26 |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | Release notes | [Release notes](docs/RELEASE_NOTES.md#english) · [CHANGELOG.md](docs/CHANGELOG.md) |
 | Checksum | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
@@ -93,7 +93,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | --- | --- |
 | SDK 版本 | **V2.1.3** |
 | 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0` |
-| 发布日期 | 2026-12-11 |
+| 发布日期 | 2026-11-26 |
 | 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | 版本说明 | [版本说明](docs/RELEASE_NOTES.md) · [CHANGELOG.md](docs/CHANGELOG.md) |
 | 校验值 | 见 [SHA256SUMS](metadata/SHA256SUMS) 与 [version.json](metadata/version.json) |
