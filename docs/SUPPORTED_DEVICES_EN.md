@@ -9,7 +9,7 @@ This page is compiled from the documents and firmware images in the V2.1.3 relea
 | RS6130 | MRS6130-P1806, MRS6130-P1812 | MRS6130-AIP-DEV-V1 | Datasheet, module manual, hardware design and PCB layout guides provided |
 | RS6240 | MRS6240-P2512 | MRS6240-AIP-DEV-V1 | Datasheet, module manual and hardware design guide provided |
 | RS6241 | MRS6241-P2828-M62, MRS6241-P2840-M81 | MRSx241-DEV-V1 | V2.1.3 adds AB-frame support and an obstacle avoidance example |
-| RS7241 | MRS7241-P2840-M81 | MRSx241-DEV-V1 | V2.1.3 adds AB frames and an obstacle avoidance example, plus a Linux HIF host sample |
+| RS7241 | MRS7241-P2828-M62, MRS7241-P2840-M81 | MRSx241-DEV-V1 | V2.1.3 adds AB frames and an obstacle avoidance example, plus a Linux HIF host sample |
 
 ## Firmware image applications in the archive
 
