@@ -2,7 +2,7 @@
 
 All notable changes to the RS6x_7x mmWave SDK are documented here. This file follows the spirit of [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic version tags](docs/RELEASING.md).
 
-For the complete, unabridged vendor notes, see [Release Notes.md](Release%20Notes.md).
+For the complete, unabridged vendor notes, see [Release Notes](docs/RELEASE_NOTES.md).
 
 ## [Unreleased]
 

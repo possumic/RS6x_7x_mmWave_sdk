@@ -1,6 +1,6 @@
 # SDK 压缩包目录说明
 
-下载 [最新 Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 并解压后，你会看到如下结构。本仓库只跟踪文档和版本元数据；下面的内容都位于**发布包**中，不在 Git 历史里。
+仓库 [`sdk/V2.1.3/`](../sdk/V2.1.3/) 中提供了 V2.1.3 发布包的解压快照，也可以从 [最新 Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 下载 ZIP 后自行解压。你会看到如下结构：
 
 ```text
 RS6x_7x_mmWave_sdk_V2.1.3/
@@ -72,4 +72,4 @@ RS6x_7x_mmWave_sdk_V2.1.3/
 - 直接提交会让每次 clone 和历史记录都非常沉重，版本升级时仓库体积持续膨胀；
 - GitHub Release 原生支持大文件、下载统计、版本说明和永久下载链接，更适合分发 SDK。
 
-因此本仓库采用“**Git 管文档与版本元数据，Release 管二进制发布包**”的方式。后续发布流程见 [RELEASING.md](RELEASING.md)。
+仓库内 `sdk/V2.1.3/` 是可浏览的解压快照，方便检索源码、文档与工具配置；[GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 仍提供官方 ZIP、校验值与下载统计，适合快速获取完整发布包。后续发布流程见 [RELEASING.md](RELEASING.md)。

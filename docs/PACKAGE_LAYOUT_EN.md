@@ -1,6 +1,6 @@
 # SDK archive layout
 
-After you download the [latest release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) and extract it, you will see the following structure. This repository tracks only documentation and version metadata; everything below lives in the **release archive**, not in Git history.
+The unpacked V2.1.3 release snapshot is available in [`sdk/V2.1.3/`](../sdk/V2.1.3/). You can also download the [latest release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) ZIP and extract it yourself. You will see the following structure:
 
 ```text
 RS6x_7x_mmWave_sdk_V2.1.3/
@@ -72,4 +72,4 @@ Some Chinese file names in the archive use GBK encoding. Certain extraction tool
 - Committing it directly would make every clone and the history very heavy, and the repository would keep growing with each release;
 - GitHub Release natively supports large files, download statistics, release notes and permanent download links, which suits SDK distribution better.
 
-Therefore this repository follows the model of "**Git for documentation and version metadata, Release for the binary package**". See [RELEASING_EN.md](RELEASING_EN.md) for the release process.
+`sdk/V2.1.3/` is a browsable unpacked snapshot for searching source code, documents and tool configuration; [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) still provides the official ZIP, checksums and download statistics. See [RELEASING_EN.md](RELEASING_EN.md) for the release process.

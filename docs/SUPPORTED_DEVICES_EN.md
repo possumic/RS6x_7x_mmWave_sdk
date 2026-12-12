@@ -40,7 +40,7 @@ Pre-built images in `Software_Kit/04_Image/`, by application and module, include
 
 When upgrading from an older version, check the following:
 
-1. Additions, changes and known issues for your chip family in [Release Notes.md](../Release%20Notes.md);
+1. Additions, changes and known issues for your chip family in [RELEASE_NOTES.md](RELEASE_NOTES.md);
 2. Whether the module model and hardware version in the firmware image file name match your hardware;
 3. Whether RadarDebugTool / RadarAnalysisTool need to be upgraded to the versions in the V2.1.3 archive;
 4. Whether API changes (such as CAN Driver, GPADC Driver and the HIF extension header) affect existing projects;

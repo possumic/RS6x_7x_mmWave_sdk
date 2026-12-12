@@ -16,7 +16,7 @@ out/
 *.pyc
 __pycache__/
 
-# Local SDK extraction (release assets are downloaded, not committed)
-RS6x_7x_mmWave_sdk_V*/
-Software_Kit/
-Hardware_Kit/
+# Local SDK extraction at the repository root (versioned snapshot lives under sdk/)
+/RS6x_7x_mmWave_sdk_V*/
+/Software_Kit/
+/Hardware_Kit/
