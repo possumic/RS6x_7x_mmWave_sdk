@@ -23,7 +23,7 @@
     "size_bytes": 1656719000,
     "sha256": "1da2d1d2e46547dc5ff332c395cef61f8adb64f8a3df04028cd95f1c24be585f",
     "download_page": "https://www.possumic.com/en/download",
-    "doc": "docs/CDK_ENVIRONMENT.md"
+    "doc": "../docs/CDK_ENVIRONMENT.md"
   },
   "supported_series": ["RS6130", "RS6240", "RS6241", "RS7241"],
   "documentation_languages": ["zh-CN", "en"],

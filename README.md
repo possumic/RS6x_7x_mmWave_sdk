@@ -21,7 +21,7 @@ Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: so
 | Released | 2026-12-11 |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | Release notes | [Release notes](docs/RELEASE_NOTES.md#english) · [CHANGELOG.md](docs/CHANGELOG.md) |
-| Checksum | [SHA256SUMS](SHA256SUMS) · [version.json](version.json) |
+| Checksum | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
 
 The full SDK is available as an unpacked snapshot in [`sdk/V2.1.3/`](sdk/V2.1.3/) and as a [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) ZIP. The Release ZIP remains the fastest way to download a complete copy; the in-repo snapshot lets you browse and diff SDK files directly on GitHub.
 
@@ -41,7 +41,7 @@ Need the development IDE? See [CDK Environment](docs/CDK_ENVIRONMENT_EN.md). For
 
 Most users can extract and use the archive directly. Verify only if a download was interrupted, the file came from a third-party mirror, or a production environment requires a traceable record. Compare the file fingerprint against the official value:
 
-- Official checksums: [SHA256SUMS](SHA256SUMS) · [version.json](version.json)
+- Official checksums: [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json)
 - Windows PowerShell: `Get-FileHash -Algorithm SHA256 <filename>`
 - Linux / macOS / Git Bash: `sha256sum <filename>`
 
@@ -98,7 +98,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | 发布日期 | 2026-12-11 |
 | 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | 版本说明 | [版本说明](docs/RELEASE_NOTES.md) · [CHANGELOG.md](docs/CHANGELOG.md) |
-| 校验值 | 见 [SHA256SUMS](SHA256SUMS) 与 [version.json](version.json) |
+| 校验值 | 见 [SHA256SUMS](metadata/SHA256SUMS) 与 [version.json](metadata/version.json) |
 
 > 完整 SDK 现同时提供仓库内解压快照 [`sdk/V2.1.3/`](sdk/V2.1.3/) 与 [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 压缩包。Release ZIP 仍适合快速下载完整包；仓库快照便于在 GitHub 上直接浏览、搜索和对比文件。
 
@@ -135,7 +135,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 普通用户下载后直接解压使用即可，无需校验。如果下载中途中断、文件来自第三方镜像，或量产环境需要留痕，可比对文件指纹确认与官方发布的一致：
 
-- 官方校验值：[SHA256SUMS](SHA256SUMS)、[version.json](version.json)
+- 官方校验值：[SHA256SUMS](metadata/SHA256SUMS)、[version.json](metadata/version.json)
 - Windows PowerShell：`Get-FileHash -Algorithm SHA256 <文件名>`
 - Linux / macOS / Git Bash：`sha256sum <文件名>`
 
@@ -151,8 +151,9 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 .
 ├── README.md                 # 项目主页（英文优先，含中文）
 ├── LICENSE                   # MIT License
-├── SHA256SUMS                # 发布包校验值
-├── version.json              # 机器可读的版本元数据
+├── metadata/                 # 发布元数据
+│   ├── SHA256SUMS            # 发布包校验值
+│   └── version.json          # 机器可读的版本元数据
 ├── sdk/
 │   └── V2.1.3/               # SDK 解压快照（硬件 / 源码 / 工具 / 固件）
 ├── docs/                     # 分类文档

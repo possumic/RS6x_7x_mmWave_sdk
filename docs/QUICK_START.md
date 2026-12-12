@@ -18,7 +18,7 @@
    Get-FileHash -Algorithm SHA256 .\RS6x_7x_mmWave_sdk_V2.1.3.zip
    ```
 
-3. 将结果与仓库根目录的 [SHA256SUMS](../SHA256SUMS) 比对。当前期望值：
+3. 将结果与仓库 `metadata/` 目录下的 [SHA256SUMS](../metadata/SHA256SUMS) 比对。当前期望值：
 
    ```text
    029fed3f11e53eb12d3fcceeb063c0c43b35f5defa5527a56d73630bb894e276
