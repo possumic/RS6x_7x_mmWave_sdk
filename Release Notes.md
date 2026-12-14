@@ -12,7 +12,7 @@
 | --- | --- |
 | SDK version / SDK 版本 | **V2.1.3** |
 | Internal ID / 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0` |
-| Released / 发布日期 | 2026-12-11 |
+| Released / 发布日期 | 2026-11-26 |
 | Package / 发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | SHA-256 | `029fed3f11e53eb12d3fcceeb063c0c43b35f5defa5527a56d73630bb894e276` |
 | Release policy / 版本规范 | [docs/RELEASING.md](docs/RELEASING.md) |
