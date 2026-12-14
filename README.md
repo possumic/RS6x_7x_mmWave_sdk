@@ -19,7 +19,7 @@ Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: so
 | --- | --- |
 | SDK version | **V2.1.3** |
 | Internal ID | `V2.1.3_R0.0_M0.0.0.0` |
-| Released | 2026-11-26 |
+| Released | 2026-12-11 |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | Release notes | [Release Notes (English)](Release%20Notes.md#english) |
 | Checksum | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
@@ -59,8 +59,24 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 - [Code of conduct](docs/CODE_OF_CONDUCT.md)
 - [Product portal](https://www.possumic.com/en/product)
 
-
-
+```text
+.
+├── README.md                 # Primary README (English first, 中文 below)
+├── Release Notes.md          # Official release notes (English first, bilingual)
+├── LICENSE                   # MIT License
+├── metadata/
+│   ├── SHA256SUMS            # Release package checksums
+│   └── version.json          # Machine-readable release metadata
+├── docs/
+│   ├── QUICK_START.md / QUICK_START_EN.md
+│   ├── PACKAGE_LAYOUT.md / PACKAGE_LAYOUT_EN.md
+│   ├── SUPPORTED_DEVICES.md / SUPPORTED_DEVICES_EN.md
+│   ├── RELEASING.md / RELEASING_EN.md
+│   ├── CDK_ENVIRONMENT.md / CDK_ENVIRONMENT_EN.md
+│   ├── CODE_OF_CONDUCT.md    # English-first bilingual code of conduct
+│   └── CONFIDENTIAL_RESOURCES.md / CONFIDENTIAL_RESOURCES_EN.md
+└── .github/                  # Issue / PR templates
+```
 
 ## Partner resources
 
@@ -94,7 +110,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | --- | --- |
 | SDK 版本 | **V2.1.3** |
 | 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0` |
-| 发布日期 | 2026-11-26 |
+| 发布日期 | 2026-12-11 |
 | 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | 版本说明 | [Release Notes.md](Release%20Notes.md) |
 | 校验值 | 见 [SHA256SUMS](metadata/SHA256SUMS) 与 [version.json](metadata/version.json) |
@@ -110,7 +126,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | RS6130 | MRS6130-P1806、MRS6130-P1812 | MRS6130-AIP-DEV-V1 | 快速入门、硬件设计、数据手册 |
 | RS6240 | MRS6240-P2512 | MRS6240-AIP-DEV-V1 | 支持点云处理与评估工具 |
 | RS6241 | MRS6241-P2828-M62、MRS6241-P2840-M81 | MRSx241-DEV-V1 | 支持 AB 帧配置与避障示例 |
-| RS7241 | MRS7241-P2828-M62、MRS7241-P2840-M81 | MRSx241-DEV-V1 | 支持 AB 帧、避障示例、Linux Host Sample |
+| RS7241 | MRS7241-P2840-M81 | — | 支持 AB 帧、避障示例、Linux Host Sample |
 
 完整清单和文档索引见 [docs/SUPPORTED_DEVICES.md](docs/SUPPORTED_DEVICES.md)。
 
@@ -143,7 +159,6 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 ```text
 .
 ├── README.md                 # 项目主页（英文优先，含中文）
-├── README_EN.md              # 英文单页版
 ├── Release Notes.md          # 官方发布说明（英中双语，英文优先）
 ├── LICENSE                   # MIT License
 ├── metadata/
