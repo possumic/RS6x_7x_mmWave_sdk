@@ -4,6 +4,8 @@
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey)
 
+> The primary [README.md](README.md) is bilingual with English first. This page is the English-only version.
+
 Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: software packages, documentation, tools, firmware images and release history.
 
 [中文 README](README.md) · [Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK Environment](docs/CDK_ENVIRONMENT_EN.md) · [Quick Start](docs/QUICK_START_EN.md) · [Release Notes](Release%20Notes.md#english) · [Release Policy](docs/RELEASING_EN.md)
@@ -17,7 +19,7 @@ Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: so
 | Released | 2026-12-11 |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | Release notes | [Release Notes (English)](Release%20Notes.md#english) |
-| Checksum | [SHA256SUMS](SHA256SUMS) · [version.json](version.json) |
+| Checksum | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
 
 The full SDK archive is distributed as a [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) asset because it contains an embedded Python environment, desktop tools and firmware images. This keeps Git clones small and every version directly downloadable.
 
@@ -37,7 +39,7 @@ Need the development IDE? See [CDK Environment](docs/CDK_ENVIRONMENT_EN.md). For
 
 Most users can extract and use the archive directly. Verify only if a download was interrupted, the file came from a third-party mirror, or a production environment requires a traceable record. Compare the file fingerprint against the official value:
 
-- Official checksums: [SHA256SUMS](SHA256SUMS) · [version.json](version.json)
+- Official checksums: [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json)
 - Windows PowerShell: `Get-FileHash -Algorithm SHA256 <filename>`
 - Linux / macOS / Git Bash: `sha256sum <filename>`
 
@@ -51,8 +53,7 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 - [Package layout](docs/PACKAGE_LAYOUT_EN.md)
 - [CDK development environment](docs/CDK_ENVIRONMENT_EN.md)
 - [Release and versioning policy](docs/RELEASING_EN.md)
-- [Code of conduct](CODE_OF_CONDUCT_EN.md)
-- [Security policy](SECURITY_EN.md)
+- [Code of conduct](docs/CODE_OF_CONDUCT.md)
 - [Product portal](https://www.possumic.com/en/product)
 
 ## Partner resources
