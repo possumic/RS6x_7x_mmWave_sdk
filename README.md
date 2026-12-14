@@ -73,7 +73,7 @@
 .
 ├── README.md                 # 项目主页（中文）
 ├── README_EN.md              # 项目主页（英文）
-├── Release Notes.md          # 官方发布说明（含变更摘要，中英双语）
+├── Release Notes.md          # 官方发布说明（英中双语，含变更摘要）
 ├── LICENSE                   # MIT License
 ├── SHA256SUMS                # 发布包校验值
 ├── version.json              # 机器可读的版本元数据
