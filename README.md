@@ -19,7 +19,7 @@ Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: so
 | --- | --- |
 | SDK version | **V2.1.3** |
 | Internal ID | `V2.1.3_R0.0_M0.0.0.0` |
-| Released | 2026-12-11 |
+| Released | 2026-11-26 |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | Release notes | [Release Notes (English)](Release%20Notes.md#english) |
 | Checksum | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
