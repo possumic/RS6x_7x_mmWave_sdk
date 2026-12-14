@@ -51,7 +51,6 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 - [Package layout](docs/PACKAGE_LAYOUT_EN.md)
 - [CDK development environment](docs/CDK_ENVIRONMENT_EN.md)
 - [Release and versioning policy](docs/RELEASING_EN.md)
-- [Contributing](CONTRIBUTING_EN.md)
 - [Code of conduct](CODE_OF_CONDUCT_EN.md)
 - [Security policy](SECURITY_EN.md)
 - [Product portal](https://www.possumic.com/en/product)

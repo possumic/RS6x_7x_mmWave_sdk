@@ -127,7 +127,7 @@ SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** �
 ## 获取帮助与贡献
 
 - 使用问题、Bug 和文档纠错请提交 [Issue](https://github.com/possumic/RS6x_7x_mmWave_sdk/issues)，并附上 SDK 版本、芯片型号、工具版本、操作系统和日志；
-- 文档改进和示例补充欢迎提交 Pull Request，详见 [CONTRIBUTING.md](CONTRIBUTING.md)；
+- 文档改进和示例补充欢迎提交 Pull Request；
 - 安全相关问题请勿公开 Issue，参见 [SECURITY.md](SECURITY.md)；
 - 产品资料与技术支持入口：[possumic.com](https://www.possumic.com/)。
 
