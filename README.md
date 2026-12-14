@@ -59,25 +59,8 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 - [Code of conduct](docs/CODE_OF_CONDUCT.md)
 - [Product portal](https://www.possumic.com/en/product)
 
-```text
-.
-├── README.md                 # Primary README (English first, 中文 below)
-├── README_EN.md              # English-only README
-├── Release Notes.md          # Official release notes (English first, bilingual)
-├── LICENSE                   # MIT License
-├── metadata/
-│   ├── SHA256SUMS            # Release package checksums
-│   └── version.json          # Machine-readable release metadata
-├── docs/
-│   ├── QUICK_START.md / QUICK_START_EN.md
-│   ├── PACKAGE_LAYOUT.md / PACKAGE_LAYOUT_EN.md
-│   ├── SUPPORTED_DEVICES.md / SUPPORTED_DEVICES_EN.md
-│   ├── RELEASING.md / RELEASING_EN.md
-│   ├── CDK_ENVIRONMENT.md / CDK_ENVIRONMENT_EN.md
-│   ├── CODE_OF_CONDUCT.md    # English-first bilingual code of conduct
-│   └── CONFIDENTIAL_RESOURCES.md / CONFIDENTIAL_RESOURCES_EN.md
-└── .github/                  # Issue / PR templates
-```
+
+
 
 ## Partner resources
 
@@ -111,7 +94,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | --- | --- |
 | SDK 版本 | **V2.1.3** |
 | 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0` |
-| 发布日期 | 2026-12-11 |
+| 发布日期 | 2026-11-26 |
 | 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | 版本说明 | [Release Notes.md](Release%20Notes.md) |
 | 校验值 | 见 [SHA256SUMS](metadata/SHA256SUMS) 与 [version.json](metadata/version.json) |
