@@ -22,7 +22,7 @@
 
 ## 2. 仓库与发布包的分工
 
-- **Git 仓库**：README、CHANGELOG、Release Notes、版本元数据、文档、Issue/PR 模板；
+- **Git 仓库**：README、Release Notes（含变更摘要）、版本元数据、文档、Issue/PR 模板；
 - **GitHub Release**：完整 SDK 压缩包、校验文件、版本说明和下载链接。
 
 不要把大于 100 MB 的二进制文件直接提交进 Git；不要删除或覆盖旧 Release。这样仓库体积不会随版本数量线性增长。
@@ -30,8 +30,8 @@
 ## 3. 发布前检查清单
 
 1. 确认变更类型（MAJOR / MINOR / PATCH），确定版本号；
-2. 整理 [`RELEASE_NOTES.md`](RELEASE_NOTES.md)，至少包含：新增功能、性能改进、问题修复、文档更新、工具更新、已知问题；
-3. 更新 `CHANGELOG.md`，用中文/英文简要列出对应用户的变化；
+2. 整理 `Release Notes.md`，至少包含：新增功能、性能改进、问题修复、文档更新、工具更新、已知问题；
+3. 更新 `Release Notes.md`，用中文/英文简要列出对应用户的变化；
 4. 更新 `version.json`：`version`、`internal_version`、`release_tag`、`released_at`、`asset.sha256`、`asset.size_bytes`；
 5. 更新 `SHA256SUMS`、README 顶部版本徽章和版本表格；
 6. 更新 [SUPPORTED_DEVICES.md](SUPPORTED_DEVICES.md)，如新增芯片、模组或镜像应用；
@@ -62,7 +62,7 @@ git push origin vX.Y.Z
 
 - Tag：`vX.Y.Z`；
 - Title：`RS6x_7x mmWave SDK vX.Y.Z`；
-- Body：粘贴 `RELEASE_NOTES.md` 对应版本内容，并附 `SHA256SUMS` 中的校验值；
+- Body：粘贴 `Release Notes.md` 对应版本内容，并附 `SHA256SUMS` 中的校验值；
 - Assets：上传 `RS6x_7x_mmWave_sdk_Vx.y.z.zip` 和 `SHA256SUMS`；
 - 稳定版勾选 **Set as a latest release**；预发布版勾选 **Set as a pre-release**；
 - 发布后用无痕窗口验证下载链接和校验值。
@@ -84,7 +84,7 @@ git push origin vX.Y.Z
 - 旧 Release 保留下载，不删除；
 - 在旧 Release 顶部添加“Deprecated / 已过时”说明，并指向推荐版本；
 - 至少保留最近两个 MINOR 版本的安全修复；
-- 若存在破坏性变更，在 `CHANGELOG.md` 和 Release Body 中写明迁移步骤。
+- 若存在破坏性变更，在 `Release Notes.md` 和 Release Body 中写明迁移步骤。
 
 ## 7. 通知用户
 

@@ -3,87 +3,11 @@
 ![version](https://img.shields.io/badge/SDK-v2.1.3-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey)
-
-<a id="english"></a>
-
-> Language: **English** · [中文](#中文)
-
-Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: software packages, documentation, tools, firmware images and release history.
-
-[中文](#中文) · [Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK Environment](docs/CDK_ENVIRONMENT_EN.md) · [Quick Start](docs/QUICK_START_EN.md) · [Changelog](docs/CHANGELOG.md) · [Release Policy](docs/RELEASING_EN.md)
-
-## Current release
-
-| Item | Value |
-| --- | --- |
-| SDK version | **V2.1.3** |
-| Internal ID | `V2.1.3_R0.0_M0.0.0.0` |
-| Released | 2026-11-26 |
-| Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
-| Release notes | [Release notes](docs/RELEASE_NOTES.md#english) · [CHANGELOG.md](docs/CHANGELOG.md) |
-| Checksum | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
-
-The full SDK is available as an unpacked snapshot in [`sdk/V2.1.3/`](sdk/V2.1.3/) and as a [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) ZIP. The Release ZIP remains the fastest way to download a complete copy; the in-repo snapshot lets you browse and diff SDK files directly on GitHub.
-
-## Get started
-
-1. Download the latest release archive.
-2. Extract it to a path without non-ASCII characters or spaces.
-3. Read the Evaluation Quick Start Guide in `Software_Kit/01_Document/EN`.
-4. Install the USB serial driver from `Software_Kit/03_Tool/USB Serial Driver`.
-5. Configure the radar with RadarDebugTool and visualize points with RadarAnalysisTool.
-6. Start development from `Software_Kit/02_SDK/psdf_sdk/project`.
-
-Need the development IDE? See [CDK Environment](docs/CDK_ENVIRONMENT_EN.md). For details see [Quick Start](docs/QUICK_START_EN.md) and [Package Layout](docs/PACKAGE_LAYOUT_EN.md).
-
-<details>
-<summary>Verify the download (optional — for production or suspect sources)</summary>
-
-Most users can extract and use the archive directly. Verify only if a download was interrupted, the file came from a third-party mirror, or a production environment requires a traceable record. Compare the file fingerprint against the official value:
-
-- Official checksums: [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json)
-- Windows PowerShell: `Get-FileHash -Algorithm SHA256 <filename>`
-- Linux / macOS / Git Bash: `sha256sum <filename>`
-
-Match the result against SHA256SUMS to confirm the file is intact and unmodified.
-
-</details>
-
-## Repository guide
-
-- [Supported devices](docs/SUPPORTED_DEVICES_EN.md)
-- [Package layout](docs/PACKAGE_LAYOUT_EN.md)
-- [CDK development environment](docs/CDK_ENVIRONMENT_EN.md)
-- [Release and versioning policy](docs/RELEASING_EN.md)
-- [Release notes](docs/RELEASE_NOTES.md)
-- [Code of conduct](docs/CODE_OF_CONDUCT.md)
-- [Product portal](https://www.possumic.com/en/product)
-
-## Partner resources
-
-Structure clearance files, radome design guides, production test guides and the production test tool are NDA-restricted and are **not available from this public repository or public Releases**. NDA partners may request access through the official business channel:
-
-- Business email: **sales@possumic.com**
-- Contact form: <https://www.possumic.com/en/contact#ct15>
-
-See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for details.
-
-## License
-
-[MIT](LICENSE). Third-party tools, PDF documents and firmware images are governed by the notices included in the release package.
-
----
-
-## 中文
-
-![version](https://img.shields.io/badge/SDK-v2.1.3-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
-![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey)
 ![language](https://img.shields.io/badge/docs-中文%20%7C%20English-orange)
 
 正和微芯（Possumic）官方毫米波雷达 SDK 仓库：提供 RS6x / RS7x 系列芯片与模组的软件开发包、文档、工具、固件镜像和版本发布记录。
 
-[English](#english) · [下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK 开发环境](docs/CDK_ENVIRONMENT.md) · [快速开始](docs/QUICK_START.md) · [更新日志](docs/CHANGELOG.md) · [发布与版本规范](docs/RELEASING.md)
+[English README](README_EN.md) · [下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK 开发环境](docs/CDK_ENVIRONMENT.md) · [快速开始](docs/QUICK_START.md) · [发布说明](Release%20Notes.md) · [发布与版本规范](docs/RELEASING.md)
 
 ---
 
@@ -93,12 +17,12 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | --- | --- |
 | SDK 版本 | **V2.1.3** |
 | 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0` |
-| 发布日期 | 2026-11-26 |
+| 发布日期 | 2026-12-11 |
 | 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
-| 版本说明 | [版本说明](docs/RELEASE_NOTES.md) · [CHANGELOG.md](docs/CHANGELOG.md) |
-| 校验值 | 见 [SHA256SUMS](metadata/SHA256SUMS) 与 [version.json](metadata/version.json) |
+| 版本说明 | [Release Notes.md](Release%20Notes.md) |
+| 校验值 | 见 [SHA256SUMS](SHA256SUMS) 与 [version.json](version.json) |
 
-> 完整 SDK 现同时提供仓库内解压快照 [`sdk/V2.1.3/`](sdk/V2.1.3/) 与 [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 压缩包。Release ZIP 仍适合快速下载完整包；仓库快照便于在 GitHub 上直接浏览、搜索和对比文件。
+> 完整 SDK 压缩包约 **210 MiB**，包含嵌入式 Python 环境、上位机工具和固件镜像，因此作为 **GitHub Release 资源**发布，而不是直接提交进 Git 历史。这样可以保证 clone 轻量、历史干净，每个版本的文件都能直接下载。
 
 ---
 
@@ -111,7 +35,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | RS6130 | MRS6130-P1806、MRS6130-P1812 | MRS6130-AIP-DEV-V1 | 快速入门、硬件设计、数据手册 |
 | RS6240 | MRS6240-P2512 | MRS6240-AIP-DEV-V1 | 支持点云处理与评估工具 |
 | RS6241 | MRS6241-P2828-M62、MRS6241-P2840-M81 | MRSx241-DEV-V1 | 支持 AB 帧配置与避障示例 |
-| RS7241 | MRS7241-P2828-M62、MRS7241-P2840-M81 | MRSx241-DEV-V1 | 支持 AB 帧、避障示例、Linux Host Sample |
+| RS7241 | MRS7241-P2840-M81 | — | 支持 AB 帧、避障示例、Linux Host Sample |
 
 完整清单和文档索引见 [docs/SUPPORTED_DEVICES.md](docs/SUPPORTED_DEVICES.md)。
 
@@ -133,7 +57,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 普通用户下载后直接解压使用即可，无需校验。如果下载中途中断、文件来自第三方镜像，或量产环境需要留痕，可比对文件指纹确认与官方发布的一致：
 
-- 官方校验值：[SHA256SUMS](metadata/SHA256SUMS)、[version.json](metadata/version.json)
+- 官方校验值：[SHA256SUMS](SHA256SUMS)、[version.json](version.json)
 - Windows PowerShell：`Get-FileHash -Algorithm SHA256 <文件名>`
 - Linux / macOS / Git Bash：`sha256sum <文件名>`
 
@@ -147,27 +71,23 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 ```text
 .
-├── README.md                 # 项目主页（英文优先，含中文）
+├── README.md                 # 项目主页（中文）
+├── README_EN.md              # 项目主页（英文）
+├── Release Notes.md          # 官方发布说明（含变更摘要，中英双语）
 ├── LICENSE                   # MIT License
-├── metadata/                 # 发布元数据
-│   ├── SHA256SUMS            # 发布包校验值
-│   └── version.json          # 机器可读的版本元数据
-├── sdk/
-│   └── V2.1.3/               # SDK 解压快照（硬件 / 源码 / 工具 / 固件）
-├── docs/                     # 分类文档
-│   ├── CHANGELOG.md          # 版本变更摘要
-│   ├── CODE_OF_CONDUCT.md    # 行为准则（中英双语）
+├── SHA256SUMS                # 发布包校验值
+├── version.json              # 机器可读的版本元数据
+├── docs/
 │   ├── QUICK_START.md        # 快速开始
 │   ├── PACKAGE_LAYOUT.md     # SDK 压缩包目录说明
-│   ├── RELEASE_NOTES.md      # 官方原始发布说明
 │   ├── SUPPORTED_DEVICES.md  # 芯片 / 模组支持矩阵
 │   ├── RELEASING.md          # 后续版本发布与更新规范
-│   ├── CDK_ENVIRONMENT.md    # CDK 开发环境获取与安装说明
+│   ├── CDK_ENVIRONMENT.md     # CDK 开发环境获取与安装说明
 │   └── CONFIDENTIAL_RESOURCES.md # 受限资料申请说明
 └── .github/                  # Issue / PR 模板
 ```
 
-完整 SDK 可在仓库 [`sdk/V2.1.3/`](sdk/V2.1.3/) 浏览，或在 [Releases](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases) 页面下载压缩包，包含：
+完整 SDK 在 [Releases](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases) 页面下载，包含：
 
 - `Hardware_Kit/`：硬件设计资料、原理图/PCB 指南、模组数据手册；
 - `Software_Kit/01_Document/`：中英文 SDK、HIF、雷达算法与工具手册；
@@ -187,7 +107,7 @@ SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** �
 
 版本规则：`vMAJOR.MINOR.PATCH`，与发布包内 `Vx.y.z_R..._M...` 标识对应。标签一经发布不再修改；修复问题请发布新的 patch 版本。详见 [发布与版本规范](docs/RELEASING.md)。
 
-- 新版本发布后，README 顶部版本徽章、`CHANGELOG.md`、`version.json` 和 `SHA256SUMS` 会同步更新；
+- 新版本发布后，README 顶部版本徽章、`Release Notes.md`、`version.json` 和 `SHA256SUMS` 会同步更新；
 - 旧版本 Release 会保留，并在说明中标注是否仍受支持；
 - 建议通过 [Releases 页面](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases) 或 Watch → Releases 订阅更新。
 
@@ -207,8 +127,8 @@ SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** �
 ## 获取帮助与贡献
 
 - 使用问题、Bug 和文档纠错请提交 [Issue](https://github.com/possumic/RS6x_7x_mmWave_sdk/issues)，并附上 SDK 版本、芯片型号、工具版本、操作系统和日志；
-- 文档改进和示例补充欢迎提交 Pull Request；
-- 安全相关问题请勿公开 Issue，请通过 [possumic.com](https://www.possumic.com/) 官方渠道反馈；
+- 文档改进和示例补充欢迎提交 Pull Request，详见 [CONTRIBUTING.md](CONTRIBUTING.md)；
+- 安全相关问题请勿公开 Issue，参见 [SECURITY.md](SECURITY.md)；
 - 产品资料与技术支持入口：[possumic.com](https://www.possumic.com/)。
 
 ---

@@ -9,7 +9,7 @@
 | RS6130 | MRS6130-P1806、MRS6130-P1812 | MRS6130-AIP-DEV-V1 | 提供数据手册、模组手册、硬件设计与 PCB Layout 指南 |
 | RS6240 | MRS6240-P2512 | MRS6240-AIP-DEV-V1 | 提供数据手册、模组手册、硬件设计指南 |
 | RS6241 | MRS6241-P2828-M62、MRS6241-P2840-M81 | MRSx241-DEV-V1 | V2.1.3 新增 AB 帧相关支持，提供避障示例 |
-| RS7241 | MRS7241-P2828-M62、MRS7241-P2840-M81 | MRSx241-DEV-V1 | V2.1.3 新增 AB 帧与避障示例，提供 Linux HIF Host Sample |
+| RS7241 | MRS7241-P2840-M81 | 见发布包硬件文档 | V2.1.3 新增 AB 帧与避障示例，提供 Linux HIF Host Sample |
 
 ## 发布包中的固件镜像应用
 
@@ -40,10 +40,10 @@
 
 从旧版本升级时请重点检查：
 
-1. `RELEASE_NOTES.md` 中对应芯片系列的新增、修改和已知问题；
+1. `Release Notes.md` 中对应芯片系列的新增、修改和已知问题；
 2. 固件镜像文件名中的模组型号与硬件版本是否匹配；
 3. RadarDebugTool / RadarAnalysisTool 是否需要升级到 V2.1.3 发布包中的版本；
 4. API 变更（如 CAN Driver、GPADC Driver、HIF 扩展头）是否影响现有工程；
 5. 产测流程是否受 efuse 与角度校准相关修复影响。
 
-更多背景见 [CHANGELOG.md](CHANGELOG.md) 与 [发布与版本规范](RELEASING.md)。
+更多背景见 [Release Notes](../Release%20Notes.md) 与 [发布与版本规范](RELEASING.md)。

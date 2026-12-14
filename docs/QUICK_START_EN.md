@@ -20,7 +20,7 @@ Most users can skip this step and go straight to extraction. Verify only if the 
    Get-FileHash -Algorithm SHA256 .\RS6x_7x_mmWave_sdk_V2.1.3.zip
    ```
 
-3. Compare the result with [SHA256SUMS](../metadata/SHA256SUMS) in the repository `metadata/` directory. The current expected value is:
+3. Compare the result with [SHA256SUMS](../SHA256SUMS) in the repository root. The current expected value is:
 
    ```text
    029fed3f11e53eb12d3fcceeb063c0c43b35f5defa5527a56d73630bb894e276
@@ -63,7 +63,7 @@ Choose a getting-started guide based on your goal (all are under `Software_Kit/0
 1. Extract and run the debug tool in `Software_Kit/03_Tool/RadarDebugTool/RadarDebugTool_V1.0.2.4.7z`, then select the target platform (RS6130 / RS6240 / RS6241 / RS7241) and serial port;
 2. Load the parameter configuration for the target application, send it and start detection;
 3. Extract and run the analysis tool for your language under `Software_Kit/03_Tool/RadarAnalysisTool/` to view point clouds and target output;
-4. If a frame period that is too short causes "incomplete data length", increase the frame period (see known issues in [CHANGELOG.md](CHANGELOG.md)).
+4. If a frame period that is too short causes "incomplete data length", increase the frame period (see known issues in [Release Notes](../Release%20Notes.md#english)).
 
 ## 7. Develop and flash
 

@@ -18,7 +18,7 @@
    Get-FileHash -Algorithm SHA256 .\RS6x_7x_mmWave_sdk_V2.1.3.zip
    ```
 
-3. 将结果与仓库 `metadata/` 目录下的 [SHA256SUMS](../metadata/SHA256SUMS) 比对。当前期望值：
+3. 将结果与仓库根目录的 [SHA256SUMS](../SHA256SUMS) 比对。当前期望值：
 
    ```text
    029fed3f11e53eb12d3fcceeb063c0c43b35f5defa5527a56d73630bb894e276
@@ -61,7 +61,7 @@ D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3
 1. 解压并运行 `Software_Kit/03_Tool/RadarDebugTool/RadarDebugTool_V1.0.2.4.7z` 中的调试工具，选择对应平台（RS6130 / RS6240 / RS6241 / RS7241）和串口；
 2. 加载目标应用对应的参数配置，下发并开始检测；
 3. 解压并运行 `Software_Kit/03_Tool/RadarAnalysisTool/` 中对应语言的分析工具查看点云和目标输出；
-4. 若帧周期设置过小导致“数据长度不完整”，请增大帧周期（见 [CHANGELOG.md](CHANGELOG.md) 已知问题）。
+4. 若帧周期设置过小导致“数据长度不完整”，请增大帧周期（见 [Release Notes](../Release%20Notes.md) 已知问题）。
 
 ## 7. 开发与烧录
 

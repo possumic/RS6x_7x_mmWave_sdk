@@ -36,7 +36,7 @@ The CDK installer is large (about 1.58 GB), is **not bundled with the SDK source
 | --- | --- |
 | Opening a project reports a path error | Place both the SDK and CDK in paths with no Chinese characters or spaces |
 | Installer blocked by security software | The installer contains `gpg.exe`, `7za.exe` and `md5deep.exe` for signing/verification, from the official CDK package; verify the signature and allow it |
-| Downloaded version does not match the SDK | Use V2.24.11 as listed on this page; changes to the pairing are reflected here and in the CHANGELOG |
+| Downloaded version does not match the SDK | Use V2.24.11 as listed on this page; changes to the pairing are reflected here and in the Release Notes |
 | Cannot find a `.cdkproj` file | Confirm you extracted the full SDK archive (the `Software_Kit/02_SDK/psdf_sdk/project` directory exists) |
 
 ## Third-party notice

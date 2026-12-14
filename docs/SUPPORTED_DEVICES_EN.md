@@ -9,7 +9,7 @@ This page is compiled from the documents and firmware images in the V2.1.3 relea
 | RS6130 | MRS6130-P1806, MRS6130-P1812 | MRS6130-AIP-DEV-V1 | Datasheet, module manual, hardware design and PCB layout guides provided |
 | RS6240 | MRS6240-P2512 | MRS6240-AIP-DEV-V1 | Datasheet, module manual and hardware design guide provided |
 | RS6241 | MRS6241-P2828-M62, MRS6241-P2840-M81 | MRSx241-DEV-V1 | V2.1.3 adds AB-frame support and an obstacle avoidance example |
-| RS7241 | MRS7241-P2828-M62, MRS7241-P2840-M81 | MRSx241-DEV-V1 | V2.1.3 adds AB frames and an obstacle avoidance example, plus a Linux HIF host sample |
+| RS7241 | MRS7241-P2840-M81 | See hardware documents in the archive | V2.1.3 adds AB frames and an obstacle avoidance example, plus a Linux HIF host sample |
 
 ## Firmware image applications in the archive
 
@@ -40,10 +40,10 @@ Pre-built images in `Software_Kit/04_Image/`, by application and module, include
 
 When upgrading from an older version, check the following:
 
-1. Additions, changes and known issues for your chip family in [RELEASE_NOTES.md](RELEASE_NOTES.md);
+1. Additions, changes and known issues for your chip family in [Release Notes.md](../Release%20Notes.md);
 2. Whether the module model and hardware version in the firmware image file name match your hardware;
 3. Whether RadarDebugTool / RadarAnalysisTool need to be upgraded to the versions in the V2.1.3 archive;
 4. Whether API changes (such as CAN Driver, GPADC Driver and the HIF extension header) affect existing projects;
 5. Whether the production test flow is affected by the efuse and angle calibration fixes.
 
-For more background, see [CHANGELOG.md](CHANGELOG.md) and the [release and versioning policy](RELEASING_EN.md).
+For more background, see [Release Notes](../Release%20Notes.md#english) and the [release and versioning policy](RELEASING_EN.md).
