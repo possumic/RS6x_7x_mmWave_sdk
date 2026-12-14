@@ -137,7 +137,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 ### 仓库导航
 
-- [支持的器件](docs/SUPPORTED_DEVICES.md)
+- [支持的型号](docs/SUPPORTED_DEVICES.md)
 - [软件包结构](docs/PACKAGE_LAYOUT.md)
 - [CDK 开发环境](docs/CDK_ENVIRONMENT.md)
 - [发布与版本规范](docs/RELEASING.md)
