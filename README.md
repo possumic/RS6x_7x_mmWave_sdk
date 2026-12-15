@@ -1,19 +1,28 @@
 # RS6x_7x mmWave SDK
 
-![version](https://img.shields.io/badge/SDK-v2.1.3-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
-![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey)
-![language](https://img.shields.io/badge/docs-English%20%7C%20%E4%B8%AD%E6%96%87-orange)
+![SDK](https://img.shields.io/github/v/release/possumic/RS6x_7x_mmWave_sdk?style=flat-square&label=SDK)
+![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey?style=flat-square)
+![docs](https://img.shields.io/badge/docs-English%20%7C%20%E4%B8%AD%E6%96%87-orange?style=flat-square)
 
 <a id="english"></a>
 
 > Language: **English** · [中文](#中文)
 
-Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: software packages, documentation, tools, firmware images and release history.
+Official Possumic mmWave radar SDK for RS6x / RS7x SoCs — documentation, host tools, firmware images and a clean, versioned release workflow.
 
-[中文](#中文) · [Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK Environment](docs/CDK_ENVIRONMENT_EN.md) · [Quick Start](docs/QUICK_START_EN.md) · [Release Notes](Release%20Notes.md#english) · [Release Policy](docs/RELEASING_EN.md)
+**[Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[Quick Start](docs/QUICK_START_EN.md)** · **[Supported devices](docs/SUPPORTED_DEVICES_EN.md)** · **[CDK environment](docs/CDK_ENVIRONMENT_EN.md)** · [Release Notes](Release%20Notes.md#english)
 
-## Current release
+---
+
+## Why this SDK
+
+- **Complete package**: SDK source, documentation, host tools and firmware images in one release archive.
+- **Multi-chip support**: RS6130, RS6240, RS6241 and RS7241 with evaluation boards and samples.
+- **Developer-friendly**: lightweight Git history; large binaries are distributed through GitHub Releases.
+- **Controlled access**: NDA-restricted engineering resources are handled in a private repository, not in this public space.
+
+## Latest release
 
 | Item | Value |
 | --- | --- |
@@ -22,9 +31,20 @@ Official Possumic mmWave radar SDK repository for the RS6x / RS7x SoC family: so
 | Released | 2026-11-26 |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | Release notes | [Release Notes (English)](Release%20Notes.md#english) |
-| Checksum | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
+| Checksums | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
 
-The full SDK archive is distributed as a [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) asset because it contains an embedded Python environment, desktop tools and firmware images. This keeps Git clones small and every version directly downloadable.
+> The SDK is distributed as a GitHub Release asset because the archive contains an embedded Python environment, desktop tools and firmware images. Git clones stay small, and every version remains directly downloadable.
+
+## Supported devices
+
+| Series | Modules / boards | Notes |
+| --- | --- | --- |
+| RS6130 | MRS6130-P1806 / MRS6130-P1812 · MRS6130-AIP-DEV-V1 | Quick start, hardware design, datasheets |
+| RS6240 | MRS6240-P2512 · MRS6240-AIP-DEV-V1 | Point-cloud tools and evaluation |
+| RS6241 | MRS6241-P2828-M62 / MRS6241-P2840-M81 · MRSx241-DEV-V1 | AB frame, obstacle avoidance |
+| RS7241 | MRS7241-P2828-M62 / MRS7241-P2840-M81 · MRSx241-DEV-V1 | AB frame, obstacle avoidance, Linux host sample |
+
+Full matrix and document index: [Supported devices](docs/SUPPORTED_DEVICES_EN.md).
 
 ## Get started
 
@@ -34,8 +54,6 @@ The full SDK archive is distributed as a [GitHub Release](https://github.com/pos
 4. Install the USB serial driver from `Software_Kit/03_Tool/USB Serial Driver`.
 5. Configure the radar with RadarDebugTool and visualize points with RadarAnalysisTool.
 6. Start development from `Software_Kit/02_SDK/psdf_sdk/project`.
-
-Need the development IDE? See [CDK Environment](docs/CDK_ENVIRONMENT_EN.md). For details see [Quick Start](docs/QUICK_START_EN.md) and [Package Layout](docs/PACKAGE_LAYOUT_EN.md).
 
 <details>
 <summary>Verify the download (optional — for production or suspect sources)</summary>
@@ -50,14 +68,20 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 
 </details>
 
-## Repository guide
+## Documentation
 
-- [Supported devices](docs/SUPPORTED_DEVICES_EN.md)
-- [Package layout](docs/PACKAGE_LAYOUT_EN.md)
-- [CDK development environment](docs/CDK_ENVIRONMENT_EN.md)
-- [Release and versioning policy](docs/RELEASING_EN.md)
-- [Code of conduct](docs/CODE_OF_CONDUCT.md)
-- [Product portal](https://www.possumic.com/en/product)
+| Start here | Reference |
+| --- | --- |
+| [Quick Start](docs/QUICK_START_EN.md) | [Supported devices](docs/SUPPORTED_DEVICES_EN.md) |
+| [CDK environment](docs/CDK_ENVIRONMENT_EN.md) | [Package layout](docs/PACKAGE_LAYOUT_EN.md) |
+| [Release Notes](Release%20Notes.md#english) | [Release policy](docs/RELEASING_EN.md) |
+| [Partner resources](docs/CONFIDENTIAL_RESOURCES_EN.md) | [Code of conduct](docs/CODE_OF_CONDUCT.md) |
+
+## Support
+
+- Report bugs and documentation issues through [GitHub Issues](https://github.com/possumic/RS6x_7x_mmWave_sdk/issues). Include SDK version, chip model, tool version, OS and logs.
+- Documentation fixes and example improvements are welcome via Pull Requests.
+- Product and technical resources: [possumic.com](https://www.possumic.com/en/product).
 
 ## Partner resources
 
@@ -76,14 +100,23 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 ## 中文
 
-![version](https://img.shields.io/badge/SDK-v2.1.3-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
-![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey)
-![language](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%7C%20English-orange)
+![SDK](https://img.shields.io/github/v/release/possumic/RS6x_7x_mmWave_sdk?style=flat-square&label=SDK)
+![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey?style=flat-square)
+![docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%7C%20English-orange?style=flat-square)
 
-正和微芯（Possumic）官方毫米波雷达 SDK 仓库：提供 RS6x / RS7x 系列芯片与模组的软件开发包、文档、工具、固件镜像和版本发布记录。
+> Language: [English](#english) · **中文**
 
-[English](#english) · [下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) · [CDK 开发环境](docs/CDK_ENVIRONMENT.md) · [快速开始](docs/QUICK_START.md) · [发布说明](Release%20Notes.md) · [发布与版本规范](docs/RELEASING.md)
+正和微芯（Possumic）官方毫米波雷达 SDK：面向 RS6x / RS7x 系列芯片，提供文档、上位机工具、固件镜像和清晰的发版流程。
+
+**[下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[快速开始](docs/QUICK_START.md)** · **[支持的型号](docs/SUPPORTED_DEVICES.md)** · **[CDK 开发环境](docs/CDK_ENVIRONMENT.md)** · [发布说明](Release%20Notes.md)
+
+### 核心亮点
+
+- **完整交付**：SDK 源码、文档、上位机工具与固件镜像集中在同一发布包；
+- **多芯片支持**：覆盖 RS6130、RS6240、RS6241、RS7241，配套评估板与示例；
+- **开发者友好**：Git 仓库保持轻量，大体积二进制通过 GitHub Releases 分发；
+- **受控资料分离**：NDA 工程资料在私有仓库单独分发，不放进公开空间。
 
 ### 当前版本
 
@@ -94,20 +127,18 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | 发布日期 | 2026-11-26 |
 | 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
 | 版本说明 | [Release Notes.md](Release%20Notes.md) |
-| 校验值 | 见 [SHA256SUMS](metadata/SHA256SUMS) 与 [version.json](metadata/version.json) |
+| 校验值 | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
 
-> 完整 SDK 压缩包约 **210 MiB**，包含嵌入式 Python 环境、上位机工具和固件镜像，因此作为 **GitHub Release 资源**发布，而不是直接提交进 Git 历史。这样可以保证 clone 轻量、历史干净，每个版本的文件都能直接下载。
+> SDK 压缩包包含嵌入式 Python 环境、桌面工具和固件镜像，因此通过 GitHub Release 发布。Git clone 保持轻量，每个版本都能直接下载。
 
-### 支持范围
+### 支持的型号
 
-本 SDK 覆盖以下芯片系列及对应模组/开发板（以发布包内最新数据手册为准）：
-
-| 芯片系列 | 代表模组 | 开发板 / 评估板 | 相关说明 |
-| --- | --- | --- | --- |
-| RS6130 | MRS6130-P1806、MRS6130-P1812 | MRS6130-AIP-DEV-V1 | 快速入门、硬件设计、数据手册 |
-| RS6240 | MRS6240-P2512 | MRS6240-AIP-DEV-V1 | 支持点云处理与评估工具 |
-| RS6241 | MRS6241-P2828-M62、MRS6241-P2840-M81 | MRSx241-DEV-V1 | 支持 AB 帧配置与避障示例 |
-| RS7241 | MRS7241-P2828-M62、MRS7241-P2840-M81 | MRSx241-DEV-V1 | 支持 AB 帧、避障示例、Linux Host Sample |
+| 芯片系列 | 代表模组 / 开发板 | 相关说明 |
+| --- | --- | --- |
+| RS6130 | MRS6130-P1806 / MRS6130-P1812 · MRS6130-AIP-DEV-V1 | 快速入门、硬件设计、数据手册 |
+| RS6240 | MRS6240-P2512 · MRS6240-AIP-DEV-V1 | 点云工具与评估 |
+| RS6241 | MRS6241-P2828-M62 / MRS6241-P2840-M81 · MRSx241-DEV-V1 | AB 帧、避障示例 |
+| RS7241 | MRS7241-P2828-M62 / MRS7241-P2840-M81 · MRSx241-DEV-V1 | AB 帧、避障示例、Linux Host Sample |
 
 完整清单和文档索引见 [docs/SUPPORTED_DEVICES.md](docs/SUPPORTED_DEVICES.md)。
 
@@ -120,14 +151,12 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 5. 使用 `RadarDebugTool` 配置参数，使用 `RadarAnalysisTool` 观察点云；
 6. 开发代码从 `Software_Kit/02_SDK/psdf_sdk/project` 开始，API 详见 SDK 参考手册。
 
-需要开发环境 IDE？见 [CDK 开发环境](docs/CDK_ENVIRONMENT.md)。详细步骤见 [快速开始](docs/QUICK_START.md)，压缩包目录说明见 [软件包结构](docs/PACKAGE_LAYOUT.md)。
-
 <details>
 <summary>校验下载文件是否完整（可选，量产或来源存疑时再做）</summary>
 
 普通用户下载后直接解压使用即可，无需校验。如果下载中途中断、文件来自第三方镜像，或量产环境需要留痕，可比对文件指纹确认与官方发布的一致：
 
-- 官方校验值：[SHA256SUMS](metadata/SHA256SUMS)、[version.json](metadata/version.json)
+- 官方校验值：[SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json)
 - Windows PowerShell：`Get-FileHash -Algorithm SHA256 <文件名>`
 - Linux / macOS / Git Bash：`sha256sum <文件名>`
 
@@ -135,14 +164,14 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 </details>
 
-### 仓库导航
+### 文档导航
 
-- [支持的型号](docs/SUPPORTED_DEVICES.md)
-- [软件包结构](docs/PACKAGE_LAYOUT.md)
-- [CDK 开发环境](docs/CDK_ENVIRONMENT.md)
-- [发布与版本规范](docs/RELEASING.md)
-- [行为准则](docs/CODE_OF_CONDUCT.md)
-- [产品官网](https://www.possumic.com/)
+| 入门 | 参考 |
+| --- | --- |
+| [快速开始](docs/QUICK_START.md) | [支持的型号](docs/SUPPORTED_DEVICES.md) |
+| [CDK 开发环境](docs/CDK_ENVIRONMENT.md) | [软件包结构](docs/PACKAGE_LAYOUT.md) |
+| [发布说明](Release%20Notes.md) | [发布与版本规范](docs/RELEASING.md) |
+| [受限资料申请](docs/CONFIDENTIAL_RESOURCES.md) | [行为准则](docs/CODE_OF_CONDUCT.md) |
 
 ### 受限资料（Partner Resources）
 
