@@ -40,10 +40,10 @@
 
 从旧版本升级时请重点检查：
 
-1. `Release Notes.md` 中对应芯片系列的新增、修改和已知问题；
+1. `Release_Notes.md` 中对应芯片系列的新增、修改和已知问题；
 2. 固件镜像文件名中的模组型号与硬件版本是否匹配；
 3. RadarDebugTool / RadarAnalysisTool 是否需要升级到 V2.1.3 发布包中的版本；
 4. API 变更（如 CAN Driver、GPADC Driver、HIF 扩展头）是否影响现有工程；
 5. 产测流程是否受 efuse 与角度校准相关修复影响。
 
-更多背景见 [Release Notes](../Release%20Notes.md) 与 [发布与版本规范](RELEASING.md)。
+更多背景见 [Release Notes](../Release_Notes.md) 与 [发布与版本规范](RELEASING.md)。

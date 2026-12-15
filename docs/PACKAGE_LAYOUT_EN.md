@@ -1,6 +1,6 @@
 # SDK archive layout
 
-The unpacked V2.1.3 release snapshot is available in [`sdk/V2.1.3/`](../sdk/V2.1.3/). You can also download the [latest release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) ZIP and extract it yourself. You will see the following structure:
+The unpacked V2.1.3 release snapshot is available in [``](../). You can also download the [latest release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) ZIP and extract it yourself. You will see the following structure:
 
 ```text
 RS6x_7x_mmWave_sdk_V2.1.3/
@@ -30,7 +30,7 @@ RS6x_7x_mmWave_sdk_V2.1.3/
 │   │   ├── HostSample/              # MCU / Linux host examples
 │   │   └── USB Serial Driver/       # USB serial drivers
 │   └── 04_Image/                    # Pre-built firmware images
-├── Release_Notes.txt                # Original official release notes
+├── Release_Notes.md                # Original official release notes
 └── filelist.txt                     # Archive directory listing
 ```
 
@@ -43,7 +43,7 @@ RS6x_7x_mmWave_sdk_V2.1.3/
 | `Software_Kit/02_SDK/psdf_sdk` | SDK source code and example projects | Start from `project/`, build and debug with the SDK reference manual |
 | `Software_Kit/03_Tool` | Flashing, debugging, analysis, host examples and drivers | Install drivers first, then tune parameters, then flash firmware |
 | `Software_Kit/04_Image` | Pre-built `.img` firmware for platforms/applications | Flash with BurnTool; the file name identifies the application and module |
-| `Release_Notes.txt` | Full official release notes (Chinese and English) | Check additions, fixes and known issues before upgrading |
+| `Release_Notes.md` | Full official release notes (Chinese and English) | Check additions, fixes and known issues before upgrading |
 
 ## Firmware image naming
 
@@ -72,4 +72,4 @@ Some Chinese file names in the archive use GBK encoding. Certain extraction tool
 - Committing it directly would make every clone and the history very heavy, and the repository would keep growing with each release;
 - GitHub Release natively supports large files, download statistics, release notes and permanent download links, which suits SDK distribution better.
 
-`sdk/V2.1.3/` is a browsable unpacked snapshot for searching source code, documents and tool configuration; [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) still provides the official ZIP, checksums and download statistics. See [RELEASING_EN.md](RELEASING_EN.md) for the release process.
+`` is a browsable unpacked snapshot for searching source code, documents and tool configuration; [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) still provides the official ZIP, checksums and download statistics. See [RELEASING_EN.md](RELEASING_EN.md) for the release process.

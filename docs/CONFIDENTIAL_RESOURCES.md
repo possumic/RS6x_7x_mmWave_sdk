@@ -40,4 +40,5 @@
 ## 相关链接
 
 - [公开 SDK 下载](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)
+- [商务会员文件索引](PARTNER_RESOURCES.md)
 - [快速开始](QUICK_START.md)

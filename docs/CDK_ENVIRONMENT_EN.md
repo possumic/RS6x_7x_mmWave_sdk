@@ -41,7 +41,7 @@ The CDK installer is large (about 1.58 GB), is **not bundled with the SDK source
 
 ## Third-party notice
 
-CDK is provided by **C-Sky** (installer metadata: `CompanyName=C-Sky`, `CompanyURL=https://www.xrvvm.cn/`). It is a third-party integrated development environment, not developed by Possumic. Its installation and use are subject to C-Sky's applicable license agreement; Possumic only provides guidance on obtaining the version paired with the RS6x/RS7x SDK. The SDK itself is licensed under the repository root [LICENSE](../LICENSE).
+CDK is provided by **C-Sky** (installer metadata: `CompanyName=C-Sky`, `CompanyURL=https://www.xrvvm.cn/`). It is a third-party integrated development environment, not developed by Possumic. Its installation and use are subject to C-Sky's applicable license agreement; Possumic only provides guidance on obtaining the version paired with the RS6x/RS7x SDK. The SDK license file will be provided separately by the legal team.
 
 <details>
 <summary>Verify the installer (optional — for production or suspect sources)</summary>

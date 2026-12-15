@@ -47,7 +47,7 @@ CDK 安装包体积较大（约 1.58 GB），**不随 SDK 源码包分发，也�
 
 CDK 由 **C-Sky** 提供（安装包元数据：`CompanyName=C-Sky`，`CompanyURL=https://www.xrvvm.cn/`），
 属于第三方集成开发环境，并非正和微芯自研软件。其安装与使用须遵守 C-Sky 相应的许可协议；
-正和微芯仅提供与 RS6x/RS7x SDK 配套的获取与版本指引。SDK 本身的许可见仓库根目录 [LICENSE](../LICENSE)。
+正和微芯仅提供与 RS6x/RS7x SDK 配套的获取与版本指引。SDK 许可文件由公司法务后续统一提供。
 
 <details>
 <summary>校验安装包是否完整（可选，量产或来源存疑时再做）</summary>

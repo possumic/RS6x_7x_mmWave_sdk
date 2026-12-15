@@ -1,7 +1,7 @@
 # Release Notes / 版本说明
 
-> This file preserves the official original release notes, reorganized by version and category with change summaries. Project home: [README.md](README.md).
-> 本文件保留官方原始发布说明，按版本与类别重新排版，含各版本变更摘要。项目主页见 [README.md](README.md)。
+> This file preserves the official original release notes, reorganized by version and category with change summaries. Project home: [Readme.md](Readme.md).
+> 本文件保留官方原始发布说明，按版本与类别重新排版，含各版本变更摘要。项目主页见 [Readme.md](Readme.md)。
 
 > **NDA-restricted resources**: Names such as the production test guide and production test tool appear only to describe version changes. These files are under NDA and are **not distributed in the public SDK package**. Request access via [docs/CONFIDENTIAL_RESOURCES.md](docs/CONFIDENTIAL_RESOURCES.md).
 > **关于受限资料**：文中出现的量产测试指南、产测工具等名称仅用于说明版本变更。这些文件属于 NDA 受控资料，**不随公开 SDK 包分发**，申请方式见 [docs/CONFIDENTIAL_RESOURCES.md](docs/CONFIDENTIAL_RESOURCES.md)。

@@ -1,7 +1,6 @@
 # RS6x_7x mmWave SDK
 
 ![SDK](https://img.shields.io/github/v/release/possumic/RS6x_7x_mmWave_sdk?style=flat-square&label=SDK)
-![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey?style=flat-square)
 ![docs](https://img.shields.io/badge/docs-English%20%7C%20%E4%B8%AD%E6%96%87-orange?style=flat-square)
 
@@ -11,7 +10,7 @@
 
 Official Possumic mmWave radar SDK for RS6x / RS7x SoCs — documentation, host tools, firmware images and a clean, versioned release workflow.
 
-**[Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[Quick Start](docs/QUICK_START_EN.md)** · **[Supported devices](docs/SUPPORTED_DEVICES_EN.md)** · **[CDK environment](docs/CDK_ENVIRONMENT_EN.md)** · [Release Notes](Release%20Notes.md#english)
+**[Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[Quick Start](docs/QUICK_START_EN.md)** · **[AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_EN.md)** · **[Supported devices](docs/SUPPORTED_DEVICES_EN.md)** · **[CDK environment](docs/CDK_ENVIRONMENT_EN.md)** · [Release Notes](Release_Notes.md#english)
 
 ---
 
@@ -30,7 +29,7 @@ Official Possumic mmWave radar SDK for RS6x / RS7x SoCs — documentation, host 
 | Internal ID | `V2.1.3_R0.0_M0.0.0.0` |
 | Released | 2026-11-26 |
 | Full package | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
-| Release notes | [Release Notes (English)](Release%20Notes.md#english) |
+| Release notes | [Release Notes (English)](Release_Notes.md#english) |
 | Checksums | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
 
 > The SDK is distributed as a GitHub Release asset because the archive contains an embedded Python environment, desktop tools and firmware images. Git clones stay small, and every version remains directly downloadable.
@@ -68,13 +67,22 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 
 </details>
 
+## AI Possumate
+
+[AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_EN.md) is an automation toolkit for building, flashing and debugging Possumic SDK projects with an AI agent. It is included in the SDK archive; download the archive from [Releases](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest).
+
+- [English guide](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_EN.md)
+- [Chinese guide](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_CN.md)
+- [Tool release notes](Software_Kit/02_SDK/psdf_sdk/ai_possumate/ReleaseNote_EN.md)
+
 ## Documentation
 
 | Start here | Reference |
 | --- | --- |
 | [Quick Start](docs/QUICK_START_EN.md) | [Supported devices](docs/SUPPORTED_DEVICES_EN.md) |
 | [CDK environment](docs/CDK_ENVIRONMENT_EN.md) | [Package layout](docs/PACKAGE_LAYOUT_EN.md) |
-| [Release Notes](Release%20Notes.md#english) | [Release policy](docs/RELEASING_EN.md) |
+| [Release Notes](Release_Notes.md#english) | [Release policy](docs/RELEASING_EN.md) |
+| [AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_EN.md) | [Partner file index](docs/PARTNER_RESOURCES.md) |
 | [Partner resources](docs/CONFIDENTIAL_RESOURCES_EN.md) | [Code of conduct](docs/CODE_OF_CONDUCT.md) |
 
 ## Support
@@ -90,18 +98,14 @@ Structure clearance files, radome design guides, production test guides and the 
 - Business email: **sales@possumic.com**
 - Contact form: <https://www.possumic.com/en/contact#ct15>
 
-See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for details.
+See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) and the [partner file index](docs/PARTNER_RESOURCES.md) for details.
 
-## License
-
-[MIT](LICENSE). Third-party tools, PDF documents and firmware images are governed by the notices included in the release package.
 
 ---
 
 ## 中文
 
 ![SDK](https://img.shields.io/github/v/release/possumic/RS6x_7x_mmWave_sdk?style=flat-square&label=SDK)
-![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 ![platform](https://img.shields.io/badge/platform-RS6x%20%7C%20RS7x-lightgrey?style=flat-square)
 ![docs](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87%20%7C%20English-orange?style=flat-square)
 
@@ -109,7 +113,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 正和微芯（Possumic）官方毫米波雷达 SDK：面向 RS6x / RS7x 系列芯片，提供文档、上位机工具、固件镜像和清晰的发版流程。
 
-**[下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[快速开始](docs/QUICK_START.md)** · **[支持的型号](docs/SUPPORTED_DEVICES.md)** · **[CDK 开发环境](docs/CDK_ENVIRONMENT.md)** · [发布说明](Release%20Notes.md)
+**[下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[快速开始](docs/QUICK_START.md)** · **[AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_CN.md)** · **[支持的型号](docs/SUPPORTED_DEVICES.md)** · **[CDK 开发环境](docs/CDK_ENVIRONMENT.md)** · [发布说明](Release_Notes.md)
 
 ### 核心亮点
 
@@ -126,7 +130,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 | 内部版本标识 | `V2.1.3_R0.0_M0.0.0.0` |
 | 发布日期 | 2026-11-26 |
 | 完整发布包 | [`RS6x_7x_mmWave_sdk_V2.1.3.zip`](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest/download/RS6x_7x_mmWave_sdk_V2.1.3.zip) |
-| 版本说明 | [Release Notes.md](Release%20Notes.md) |
+| 版本说明 | [Release_Notes.md](Release_Notes.md) |
 | 校验值 | [SHA256SUMS](metadata/SHA256SUMS) · [version.json](metadata/version.json) |
 
 > SDK 压缩包包含嵌入式 Python 环境、桌面工具和固件镜像，因此通过 GitHub Release 发布。Git clone 保持轻量，每个版本都能直接下载。
@@ -164,13 +168,22 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 
 </details>
 
+### AI Possumate
+
+[AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_CN.md) 是面向 Possumic SDK 工程的自动化工具包，可由 AI Agent 协助完成编译、烧录、复位与 HIF 数据分析。工具随 SDK 发布包提供，请从 [Releases](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 下载完整包后使用。
+
+- [英文手册](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_EN.md)
+- [中文手册](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_CN.md)
+- [工具发布说明](Software_Kit/02_SDK/psdf_sdk/ai_possumate/ReleaseNote_CN.md)
+
 ### 文档导航
 
 | 入门 | 参考 |
 | --- | --- |
 | [快速开始](docs/QUICK_START.md) | [支持的型号](docs/SUPPORTED_DEVICES.md) |
 | [CDK 开发环境](docs/CDK_ENVIRONMENT.md) | [软件包结构](docs/PACKAGE_LAYOUT.md) |
-| [发布说明](Release%20Notes.md) | [发布与版本规范](docs/RELEASING.md) |
+| [发布说明](Release_Notes.md) | [发布与版本规范](docs/RELEASING.md) |
+| [AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_CN.md) | [商务会员文件索引](docs/PARTNER_RESOURCES.md) |
 | [受限资料申请](docs/CONFIDENTIAL_RESOURCES.md) | [行为准则](docs/CODE_OF_CONDUCT.md) |
 
 ### 受限资料（Partner Resources）
@@ -180,7 +193,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 - 商务邮箱：**sales@possumic.com**
 - 官网表单：<https://www.possumic.com/en/contact#ct15>
 
-详情见 [docs/CONFIDENTIAL_RESOURCES.md](docs/CONFIDENTIAL_RESOURCES.md)。
+详情见 [docs/CONFIDENTIAL_RESOURCES.md](docs/CONFIDENTIAL_RESOURCES.md) 和 [商务会员文件索引](docs/PARTNER_RESOURCES.md)。
 
 ### 获取帮助与贡献
 
@@ -188,6 +201,3 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) for d
 - 文档改进和示例补充欢迎提交 Pull Request；
 - 产品资料与技术支持入口：[possumic.com](https://www.possumic.com/)。
 
-### 许可证
-
-本项目采用 [MIT License](LICENSE)。第三方工具、PDF 文档和固件镜像的许可以发布包内各自声明为准。

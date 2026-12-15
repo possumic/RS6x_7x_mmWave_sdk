@@ -13,7 +13,7 @@
 
 - [ ] 中英文文档已同步（如适用）
 - [ ] 链接可正常访问
-- [ ] 涉及版本的信息已同步更新 `version.json`、`Release Notes.md` 和 README
+- [ ] 涉及版本的信息已同步更新 `metadata/version.json`、`Release_Notes.md` 和 README
 - [ ] 未提交大体积二进制文件或敏感信息
 
 ## 验证方式
