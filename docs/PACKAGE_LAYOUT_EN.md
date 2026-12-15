@@ -1,6 +1,6 @@
 # SDK archive layout
 
-The unpacked V2.1.3 release snapshot is available in [``](../). You can also download the [latest release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) ZIP and extract it yourself. You will see the following structure:
+The unpacked V2.1.3 release snapshot is available at the [repository root](../Readme.md). You can also download the [latest release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) ZIP and extract it yourself. You will see the following structure:
 
 ```text
 RS6x_7x_mmWave_sdk_V2.1.3/

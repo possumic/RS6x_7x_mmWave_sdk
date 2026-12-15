@@ -1,6 +1,6 @@
 # SDK 压缩包目录说明
 
-仓库 [``](../) 中提供了 V2.1.3 发布包的解压快照，也可以从 [最新 Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 下载 ZIP 后自行解压。你会看到如下结构：
+仓库 [根目录](../Readme.md) 中提供了 V2.1.3 发布包的解压快照，也可以从 [最新 Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 下载 ZIP 后自行解压。你会看到如下结构：
 
 ```text
 RS6x_7x_mmWave_sdk_V2.1.3/
