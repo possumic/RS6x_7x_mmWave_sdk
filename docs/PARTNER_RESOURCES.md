@@ -10,7 +10,7 @@
 
 - `Hardware_Kit/01_Document/CN/RS6xxx_量产测试_指导手册_V2.8.pdf`
 - `Hardware_Kit/01_Document/CN/RS6xxx_雷达天线罩设计_指导手册_V1.6.pdf`
-- `Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf`
+- `Hardware_Kit/01_Document/EN/RS6xxx_Production_Testing_Guide_V2.8.pdf`
 - `Hardware_Kit/01_Document/EN/RS6xxx_Radar_Radome_Guidelines_V1.6_20250916.pdf`
 - `Hardware_Kit/02_STP/RS6130_Clearance.stp`
 - `Hardware_Kit/02_STP/RS6240_Clearance.stp`
