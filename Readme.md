@@ -10,7 +10,7 @@
 
 Official Possumic mmWave radar SDK for RS6x / RS7x SoCs — documentation, host tools, firmware images and a clean, versioned release workflow.
 
-**[Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[Quick Start](docs/QUICK_START_EN.md)** · **[AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_EN.md)** · **[Supported devices](docs/SUPPORTED_DEVICES_EN.md)** · **[CDK environment](docs/CDK_ENVIRONMENT_EN.md)** · [Release Notes](Release_Notes.md#english)
+**[Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[Quick Start](docs/QUICK_START_EN.md)** · **[AI Possumate](#ai-possumate-en)** · **[Supported devices](docs/SUPPORTED_DEVICES_EN.md)** · **[CDK environment](docs/CDK_ENVIRONMENT_EN.md)** · [Release Notes](Release_Notes.md#english)
 
 ---
 
@@ -67,6 +67,8 @@ Match the result against SHA256SUMS to confirm the file is intact and unmodified
 
 </details>
 
+<a id="ai-possumate-en"></a>
+
 ## AI Possumate
 
 [AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_EN.md) is an automation toolkit for building, flashing and debugging Possumic SDK projects with an AI agent. It is included in the SDK archive; download the archive from [Releases](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest).
@@ -113,7 +115,7 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) and t
 
 正和微芯（Possumic）官方毫米波雷达 SDK：面向 RS6x / RS7x 系列芯片，提供文档、上位机工具、固件镜像和清晰的发版流程。
 
-**[下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[快速开始](docs/QUICK_START.md)** · **[AI Possumate](Software_Kit/02_SDK/psdf_sdk/ai_possumate/README_CN.md)** · **[支持的型号](docs/SUPPORTED_DEVICES.md)** · **[CDK 开发环境](docs/CDK_ENVIRONMENT.md)** · [发布说明](Release_Notes.md)
+**[下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[快速开始](docs/QUICK_START.md)** · **[AI Possumate](#ai-possumate-cn)** · **[支持的型号](docs/SUPPORTED_DEVICES.md)** · **[CDK 开发环境](docs/CDK_ENVIRONMENT.md)** · [发布说明](Release_Notes.md)
 
 ### 核心亮点
 
@@ -167,6 +169,8 @@ See [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_EN.md) and t
 把得到的结果与 SHA256SUMS 中的值比对，一致即说明文件完整未被改动。
 
 </details>
+
+<a id="ai-possumate-cn"></a>
 
 ### AI Possumate
 
