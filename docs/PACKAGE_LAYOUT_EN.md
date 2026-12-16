@@ -72,4 +72,4 @@ Some Chinese file names in the archive use GBK encoding. Certain extraction tool
 - Committing it directly would make every clone and the history very heavy, and the repository would keep growing with each release;
 - GitHub Release natively supports large files, download statistics, release notes and permanent download links, which suits SDK distribution better.
 
-`` is a browsable unpacked snapshot for searching source code, documents and tool configuration; [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) still provides the official ZIP, checksums and download statistics. See [RELEASING_EN.md](RELEASING_EN.md) for the release process.
+`` is a browsable unpacked snapshot for searching source code, documents and tool configuration; [GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) still provides the official ZIP and download statistics. See [RELEASING_EN.md](RELEASING_EN.md) for the release process.

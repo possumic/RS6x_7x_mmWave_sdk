@@ -9,24 +9,20 @@ This page gets you up and running with the RS6x / RS7x mmWave radar SDK as quick
 - The [latest SDK archive](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest);
 - At least 1 GB of free disk space is recommended (the archive is about 210 MiB and expands to about 365 MiB).
 
-## 2. Verify the download (optional)
+## 2. Install the CDK development environment
 
-Most users can skip this step and go straight to extraction. Verify only if the download was interrupted, the file came from a third-party mirror, or your production process requires traceability.
+The `.cdkproj` projects in this SDK require **C-Sky Development Kit (CDK) V2.24.11**. The CDK installer is about 1.58 GB and is neither bundled with the SDK source package nor tracked in Git:
 
-1. Open the [Releases page](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) and download `RS6x_7x_mmWave_sdk_V2.1.3.zip`.
-2. In PowerShell, compute the hash:
+- Official download page: <https://www.possumic.com/en/download> (look for the CDK / development environment entry);
+- For a direct link or an offline copy, contact <sales@possumic.com>.
 
-   ```powershell
-   Get-FileHash -Algorithm SHA256 .\RS6x_7x_mmWave_sdk_V2.1.3.zip
-   ```
+Download it, extract to a path with **no Chinese characters or spaces**, and run `setup.exe` to complete the installation. For version details, installation steps and FAQ, see [CDK_ENVIRONMENT_EN.md](CDK_ENVIRONMENT_EN.md).
 
-3. Compare the result with [SHA256SUMS](../metadata/SHA256SUMS) in the repository root. The current expected value is:
+## 3. Download the SDK
 
-   ```text
-   029fed3f11e53eb12d3fcceeb063c0c43b35f5defa5527a56d73630bb894e276
-   ```
+Open the [Releases page](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) and download `RS6x_7x_mmWave_sdk_V2.1.3.zip`.
 
-## 3. Extract
+## 4. Extract
 
 Extract to a path with **no Chinese characters, spaces or special characters**, for example:
 
@@ -36,7 +32,7 @@ D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3
 
 If Chinese file names appear garbled after extraction, re-extract with a tool that supports GBK file names, such as 7-Zip. See [PACKAGE_LAYOUT_EN.md](PACKAGE_LAYOUT_EN.md) for the directory layout.
 
-## 4. Read this document first
+## 5. Read this document first
 
 Choose a getting-started guide based on your goal (all are under `Software_Kit/01_Document/`):
 
@@ -48,7 +44,7 @@ Choose a getting-started guide based on your goal (all are under `Software_Kit/0
 | API reference | `CN/RS6x_7x_SDK_参考手册_V1.4.pdf` | `EN/RS6x_7x_SDK_Reference_Manual_V1.4.pdf` |
 | Point cloud processing | `CN/RS6x_7x_毫米波雷达_点云流程_参考手册_V1.3.pdf` | `EN/RS6x_7x_mmWave_Radar_Point_Cloud_Processing_Reference_Manual_V1.3.pdf` |
 
-## 5. Connect the hardware
+## 6. Connect the hardware
 
 1. Power the board/module correctly and connect the UART / SPI and other interfaces as described in the hardware documents; wiring definitions are in the hardware design and module manuals under `Hardware_Kit/01_Document/`.
 2. Install the USB serial driver:
@@ -58,14 +54,14 @@ Choose a getting-started guide based on your goal (all are under `Software_Kit/0
 
 3. Confirm the assigned COM port in Device Manager.
 
-## 6. Configure and observe
+## 7. Configure and observe
 
 1. Extract and run the debug tool in `Software_Kit/03_Tool/RadarDebugTool/RadarDebugTool_V1.0.2.4.7z`, then select the target platform (RS6130 / RS6240 / RS6241 / RS7241) and serial port;
 2. Load the parameter configuration for the target application, send it and start detection;
 3. Extract and run the analysis tool for your language under `Software_Kit/03_Tool/RadarAnalysisTool/` to view point clouds and target output;
 4. If a frame period that is too short causes "incomplete data length", increase the frame period (see known issues in [Release Notes](../Release_Notes.md#english)).
 
-## 7. Develop and flash
+## 8. Develop and flash
 
 - SDK source entry point: `Software_Kit/02_SDK/psdf_sdk/`, with main subdirectories `project`, `platform`, `kernel`, `libs`, `subsys` and `ai_possumate`;
 - Example projects: `basic`, `driver`, `hello_word`, `mmwave` and `subsys` under `psdf_sdk/project/`;
@@ -73,7 +69,7 @@ Choose a getting-started guide based on your goal (all are under `Software_Kit/0
 - Firmware flashing: use `Software_Kit/03_Tool/BurnTool/BurnTool_V1.1.1.2.7z` with `DownloadLib`; see `RS6x_7x_Firmware_Download_Development_Manual_V1.10.pdf` for the detailed procedure;
 - Pre-built images: `Software_Kit/04_Image/`, named `<application>_<module>_<version>.img`, for example `ObstacleAvoidance_mrs6241_p2840_hs.img`.
 
-## 8. Host integration examples
+## 9. Host integration examples
 
 `Software_Kit/03_Tool/HostSample/` provides:
 
@@ -85,9 +81,9 @@ For HIF protocol details, see `RS6x_7x_HIF_Reference_Manual_V1.3.pdf`.
 
 ## Need help?
 
-First check [SUPPORTED_DEVICES_EN.md](SUPPORTED_DEVICES_EN.md) to confirm chip/module support, then open an issue including:
+Open an issue including:
 
-- SDK version and internal version ID (from `version.json`);
+- SDK version and internal version ID;
 - Chip model, module model and development board version;
 - Tools and versions used, and the operating system;
 - Full logs, parameter configuration and minimal reproduction steps.

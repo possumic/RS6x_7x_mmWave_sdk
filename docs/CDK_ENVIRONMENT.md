@@ -22,9 +22,6 @@ CDK 安装包体积较大（约 1.58 GB），**不随 SDK 源码包分发，也�
 - 官网下载页：<https://www.possumic.com/en/download>（在列表中查找 CDK / 开发环境条目）
 - 如需直链或离线介质，请联系：<sales@possumic.com>
 
-> 维护者注意：若在官网 OSS 上架后有稳定直链，可将上面的下载页链接替换为
-> `https://zhenghewx.oss-cn-guangzhou.aliyuncs.com/...` 形式的直链，并保持本页 SHA-256 与线上文件一致。
-
 ## 安装步骤
 
 1. 从官网下载页获取安装包；
@@ -48,16 +45,3 @@ CDK 安装包体积较大（约 1.58 GB），**不随 SDK 源码包分发，也�
 CDK 由 **C-Sky** 提供（安装包元数据：`CompanyName=C-Sky`，`CompanyURL=https://www.xrvvm.cn/`），
 属于第三方集成开发环境，并非正和微芯自研软件。其安装与使用须遵守 C-Sky 相应的许可协议；
 正和微芯仅提供与 RS6x/RS7x SDK 配套的获取与版本指引。SDK 许可文件由公司法务后续统一提供。
-
-<details>
-<summary>校验安装包是否完整（可选，量产或来源存疑时再做）</summary>
-
-正常从官网下载后直接安装即可，无需校验。如果下载中途中断、文件来自第三方，或量产环境需要留痕，可比对文件指纹确认与官方一致：
-
-- 官方 SHA-256：`1da2d1d2e46547dc5ff332c395cef61f8adb64f8a3df04028cd95f1c24be585f`
-- Windows PowerShell：`Get-FileHash -Algorithm SHA256 .\cdk-windows-V2.24.11-20250612-1933.zip`
-- Linux / macOS / Git Bash：`sha256sum cdk-windows-V2.24.11-20250612-1933.zip`
-
-结果一致即说明文件完整未被改动。
-
-</details>

@@ -9,22 +9,20 @@
 - [最新 SDK 压缩包](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)；
 - 建议预留 1 GB 以上磁盘空间（压缩包约 210 MiB，解压后约 365 MiB）。
 
-## 2. 下载并校验
+## 2. 安装 CDK 开发环境
 
-1. 打开 [Releases 页面](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)，下载 `RS6x_7x_mmWave_sdk_V2.1.3.zip`。
-2. 在 PowerShell 中校验：
+SDK 中的 `.cdkproj` 工程需要 **C-Sky Development Kit（CDK）V2.24.11** 打开编译。CDK 安装包约 1.58 GB，不随 SDK 源码包分发，也不纳入 Git：
 
-   ```powershell
-   Get-FileHash -Algorithm SHA256 .\RS6x_7x_mmWave_sdk_V2.1.3.zip
-   ```
+- 官网下载页：<https://www.possumic.com/en/download>（查找 CDK / 开发环境条目）；
+- 如需直链或离线介质，联系 <sales@possumic.com>。
 
-3. 将结果与仓库根目录的 [SHA256SUMS](../metadata/SHA256SUMS) 比对。当前期望值：
+下载后解压到**不含中文和空格**的路径并运行 `setup.exe` 完成安装。版本信息、安装步骤和常见问题详见 [CDK_ENVIRONMENT.md](CDK_ENVIRONMENT.md)。
 
-   ```text
-   029fed3f11e53eb12d3fcceeb063c0c43b35f5defa5527a56d73630bb894e276
-   ```
+## 3. 下载 SDK
 
-## 3. 解压
+打开 [Releases 页面](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)，下载 `RS6x_7x_mmWave_sdk_V2.1.3.zip`。
+
+## 4. 解压
 
 解压到**不含中文、空格和特殊字符**的路径，例如：
 
@@ -34,7 +32,7 @@ D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3
 
 如果解压后中文文件名出现乱码，建议使用 7-Zip 等支持 GBK 文件名的解压工具重新解压。目录说明见 [PACKAGE_LAYOUT.md](PACKAGE_LAYOUT.md)。
 
-## 4. 先读这份文档
+## 5. 先读这份文档
 
 根据目标选择入门手册（都在 `Software_Kit/01_Document/` 下）：
 
@@ -46,7 +44,7 @@ D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3
 | API 参考 | `CN/RS6x_7x_SDK_参考手册_V1.4.pdf` | `EN/RS6x_7x_SDK_Reference_Manual_V1.4.pdf` |
 | 点云数据处理 | `CN/RS6x_7x_毫米波雷达_点云流程_参考手册_V1.3.pdf` | `EN/RS6x_7x_mmWave_Radar_Point_Cloud_Processing_Reference_Manual_V1.3.pdf` |
 
-## 5. 连接硬件
+## 6. 连接硬件
 
 1. 根据开发板/模组资料正确供电并连接 UART / SPI 等接口；接线定义见 `Hardware_Kit/01_Document/` 中的硬件设计和模组手册。
 2. 安装串口驱动：
@@ -56,14 +54,14 @@ D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3
 
 3. 在设备管理器中确认分配的 COM 口。
 
-## 6. 配置与观察
+## 7. 配置与观察
 
 1. 解压并运行 `Software_Kit/03_Tool/RadarDebugTool/RadarDebugTool_V1.0.2.4.7z` 中的调试工具，选择对应平台（RS6130 / RS6240 / RS6241 / RS7241）和串口；
 2. 加载目标应用对应的参数配置，下发并开始检测；
 3. 解压并运行 `Software_Kit/03_Tool/RadarAnalysisTool/` 中对应语言的分析工具查看点云和目标输出；
 4. 若帧周期设置过小导致“数据长度不完整”，请增大帧周期（见 [Release Notes](../Release_Notes.md) 已知问题）。
 
-## 7. 开发与烧录
+## 8. 开发与烧录
 
 - SDK 源码入口：`Software_Kit/02_SDK/psdf_sdk/`，主要子目录为 `project`、`platform`、`kernel`、`libs`、`subsys`、`ai_possumate`；
 - 示例工程：`psdf_sdk/project/` 下的 `basic`、`driver`、`hello_word`、`mmwave`、`subsys`；
@@ -71,7 +69,7 @@ D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3
 - 固件烧录：使用 `Software_Kit/03_Tool/BurnTool/BurnTool_V1.1.1.2.7z` 与 `DownloadLib`，详细流程见 `RS6x_7x_固件下载_开发手册_V1.10.pdf`；
 - 预编译镜像：`Software_Kit/04_Image/`，命名格式为 `<应用>_<模组>_<版本>.img`，例如 `ObstacleAvoidance_mrs6241_p2840_hs.img`。
 
-## 8. 主机接入示例
+## 9. 主机接入示例
 
 `Software_Kit/03_Tool/HostSample/` 提供：
 
@@ -83,9 +81,9 @@ HIF 协议细节见 `RS6x_7x_HIF_参考手册_V1.3.pdf`。
 
 ## 遇到问题？
 
-请先阅读 [SUPPORTED_DEVICES.md](SUPPORTED_DEVICES.md) 确认芯片/模组支持情况，然后提交 Issue 并附上：
+提交 Issue 并附上：
 
-- SDK 版本和内部版本标识（可从 `version.json` 获取）；
+- SDK 版本和内部版本标识；
 - 芯片型号、模组型号、开发板版本；
 - 使用的工具及版本、操作系统；
 - 完整日志、参数配置和最小复现步骤。

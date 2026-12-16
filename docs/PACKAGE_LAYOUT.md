@@ -72,4 +72,4 @@ RS6x_7x_mmWave_sdk_V2.1.3/
 - 直接提交会让每次 clone 和历史记录都非常沉重，版本升级时仓库体积持续膨胀；
 - GitHub Release 原生支持大文件、下载统计、版本说明和永久下载链接，更适合分发 SDK。
 
-仓库内 `` 是可浏览的解压快照，方便检索源码、文档与工具配置；[GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 仍提供官方 ZIP、校验值与下载统计，适合快速获取完整发布包。后续发布流程见 [RELEASING.md](RELEASING.md)。
+仓库内 `` 是可浏览的解压快照，方便检索源码、文档与工具配置；[GitHub Release](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest) 仍提供官方 ZIP 与下载统计，适合快速获取完整发布包。后续发布流程见 [RELEASING.md](RELEASING.md)。

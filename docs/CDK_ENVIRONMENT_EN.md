@@ -20,8 +20,6 @@ The CDK installer is large (about 1.58 GB), is **not bundled with the SDK source
 - Official download page: <https://www.possumic.com/en/download> (look for the CDK / development environment entry)
 - For a direct link or an offline copy, contact: <sales@possumic.com>
 
-> Maintainer note: once a stable direct link is published on the official OSS, the download page link above can be replaced with an `https://zhenghewx.oss-cn-guangzhou.aliyuncs.com/...` URL. Keep the checksum in this page consistent with the online file.
-
 ## Installation steps
 
 1. Download the installer from the official download page;
@@ -42,16 +40,3 @@ The CDK installer is large (about 1.58 GB), is **not bundled with the SDK source
 ## Third-party notice
 
 CDK is provided by **C-Sky** (installer metadata: `CompanyName=C-Sky`, `CompanyURL=https://www.xrvvm.cn/`). It is a third-party integrated development environment, not developed by Possumic. Its installation and use are subject to C-Sky's applicable license agreement; Possumic only provides guidance on obtaining the version paired with the RS6x/RS7x SDK. The SDK license file will be provided separately by the legal team.
-
-<details>
-<summary>Verify the installer (optional — for production or suspect sources)</summary>
-
-Normally you can install directly after downloading from the official page. Verify only if the download was interrupted, the file came from a third party, or your production environment requires traceability:
-
-- Official SHA-256: `1da2d1d2e46547dc5ff332c395cef61f8adb64f8a3df04028cd95f1c24be585f`
-- Windows PowerShell: `Get-FileHash -Algorithm SHA256 .\cdk-windows-V2.24.11-20250612-1933.zip`
-- Linux / macOS / Git Bash: `sha256sum cdk-windows-V2.24.11-20250612-1933.zip`
-
-A matching result confirms the file is intact and unmodified.
-
-</details>

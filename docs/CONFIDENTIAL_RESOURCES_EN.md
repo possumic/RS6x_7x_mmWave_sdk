@@ -29,7 +29,7 @@ Please include when requesting:
 3. Project background and intended use of the resources;
 4. NDA status or your business contact.
 
-After confirmation by the business and technical teams, access to the private resource repository is granted to authorized accounts, along with the resource package and checksums for the corresponding version.
+After confirmation by the business and technical teams, access to the private resource repository is granted to authorized accounts, along with the resource package for the corresponding version.
 
 ## Please do not
 
