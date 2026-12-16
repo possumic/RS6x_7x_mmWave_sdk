@@ -1,20 +1,37 @@
-# OS / editor
+# ---------------------------------------------------------------------------
+# RS6x / RS7x mmWave SDK - ignore rules
+# ---------------------------------------------------------------------------
+# NOTE: .gitignore only affects UNTRACKED files. It does not remove files
+# that are already committed to the repository.
+
+# OS / editor / temporary files
 Thumbs.db
 Desktop.ini
 .DS_Store
 *.swp
+*.tmp
+*.bak
+*.orig
+*.rej
+~$*
 .idea/
 .vscode/
 
-# Build output
-build/
-dist/
-out/
+# Local SDK archive extracted at the repository root
+/RS6x_7x_mmWave_sdk_V*/
+
+# Build output (anchored to repo root; vendored tools may ship their own)
+/build/
+/dist/
+/out/
 *.o
 *.obj
 *.log
 *.pyc
+*.pyo
 __pycache__/
-
-# Local SDK extraction at the repository root
-/RS6x_7x_mmWave_sdk_V*/
+.pytest_cache/
+.mypy_cache/
+/.venv/
+/env/
+*.egg-info/

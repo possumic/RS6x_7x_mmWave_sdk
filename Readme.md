@@ -93,7 +93,7 @@ For details see [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_
 1. 下载 [最新 Release 压缩包](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)；
 2. 安装 CDK IDE（C-Sky Development Kit V2.24.11），下载链接与安装步骤见 [CDK 开发环境](docs/CDK_ENVIRONMENT.md)；
 3. 解压到**不含中文和空格**的路径，例如 `D:\Possumic\RS6x_7x_mmWave_sdk_V2.1.3`；
-4. 先读 `Software_Kit/01_Document/CN` 或 `EN` 中的 **Evaluation Quick Start Guide**；
+4. 先读 `Software_Kit/01_Document/CN` 中的《RS6x_7x_毫米波雷达评估_快速入门》文档；
 5. 安装 `Software_Kit/03_Tool/USB Serial Driver` 下的串口驱动，连接模块；
 6. 使用 `RadarDebugTool` 配置参数，使用 `RadarAnalysisTool` 观察点云；
 7. 开发代码从 `Software_Kit/02_SDK/psdf_sdk/project` 开始，API 详见 SDK 参考手册。

@@ -1,15 +1,54 @@
-* text=auto
+# ---------------------------------------------------------------------------
+# RS6x / RS7x mmWave SDK - attribute rules
+# ---------------------------------------------------------------------------
+# This repository vendors a complete SDK toolchain (WPy64 Python, CDK
+# projects, FreeRTOS, host tools, firmware images). Files are release
+# payloads and must stay byte-for-byte identical to the upstream package.
+#
+# Do NOT force LF on vendored text files. Doing so leaves a permanently
+# dirty worktree on Windows (core.autocrlf=true), emits "CRLF will be
+# replaced by LF" warnings on every git operation, and silently rewrites
+# third-party bytes such as licenses and CRLF shell scripts.
 
-*.md text eol=lf
-*.txt text eol=lf
-*.json text eol=lf
-*.yml text eol=lf
-*.yaml text eol=lf
+# Default: preserve bytes, no line-ending conversion for any file.
+* -text
 
-*.pdf binary
-*.zip binary
-*.7z binary
-*.img binary
-*.dll binary
-*.png binary
-*.jpg binary
+# First-party documents maintained in this repo: normalized to LF.
+/Readme.md          text eol=lf
+/Release_Notes.md   text eol=lf
+/docs/*.md          text eol=lf
+/.github/*.md       text eol=lf
+/.github/**/*.md    text eol=lf
+
+# Binary payloads: no diff / no merge, bytes untouched.
+# Firmware, archives, encoded images
+*.img    binary
+*.bin    binary
+*.hex    binary
+*.elf    binary
+*.axf    binary
+*.7z     binary
+*.zip    binary
+*.rar    binary
+*.gz     binary
+*.tar    binary
+*.enc    binary
+*.typed  binary
+# Native binaries and libraries
+*.exe    binary
+*.dll    binary
+*.pyd    binary
+*.lib    binary
+*.a      binary
+*.so     binary
+*.obj    binary
+*.o      binary
+# Images and documents
+*.pdf    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.bmp    binary
+*.ico    binary
+*.xbm    binary
