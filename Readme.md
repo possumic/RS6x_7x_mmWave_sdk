@@ -56,7 +56,7 @@ Official Possumic mmWave radar SDK for RS6x / RS7x SoCs — documentation, host 
 
 ## Partner resources
 
-Structure clearance files, radome design guides, production test guides and the production test tool are NDA-restricted and are **not available from this public repository or public Releases**. NDA partners may request access through the official business channel:
+Production test guides and the production test tool are NDA-restricted and are **not available from this public repository or public Releases** (radome design guides and mechanical clearance models are now included in the public SDK package). NDA partners may request access through the official business channel:
 
 - Business email: **sales@possumic.com**
 - Contact form: <https://www.possumic.com/en/contact#ct15>
@@ -114,7 +114,7 @@ For details see [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_
 
 ### 受限资料（Partner Resources）
 
-结构 clearance 模型、天线罩设计指南、量产测试指南和产测工具属于 NDA 受控资料，**不在公开仓库或公开 Release 中提供下载**。已签署 NDA 的客户/合作伙伴请通过官方商务渠道申请访问权限：
+量产测试指南和产测工具属于 NDA 受控资料，**不在公开仓库或公开 Release 中提供下载**（天线罩设计指南与结构 clearance 模型已随公开 SDK 包提供）。已签署 NDA 的客户/合作伙伴请通过官方商务渠道申请访问权限：
 
 - 商务邮箱：**sales@possumic.com**
 - 官网表单：<https://www.possumic.com/en/contact#ct15>

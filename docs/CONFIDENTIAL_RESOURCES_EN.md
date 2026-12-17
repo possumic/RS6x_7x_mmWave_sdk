@@ -1,17 +1,15 @@
 # Partner resources (restricted)
 
-Some design, mechanical, production test and production test tool resources are controlled assets of Possumic and are **not available to all public users**. The development environment, documentation, examples and public tools in the public SDK are unaffected.
+Production test guides and production test tool resources are controlled assets of Possumic and are **not available to all public users**. The development environment, documentation (including radome design guides), mechanical clearance models, examples and public tools in the public SDK are unaffected.
 
 ## Which resources are restricted
 
 | Category | Description |
 | --- | --- |
-| Mechanical clearance models | Clearance files for RS6130 / RS6240 |
-| Radome design guides | Radar radome design guidelines (Chinese and English) |
 | Production test guides | Production testing guidelines (Chinese and English) |
 | Production test tools | ProductTestingAnalysisTool and related examples |
 
-The above files are not provided in the public repository, public Releases or public download links.
+The above files are not provided in the public repository, public Releases or public download links. Radome design guides and mechanical clearance models are now included in the public SDK package.
 
 ## How to request access
 
