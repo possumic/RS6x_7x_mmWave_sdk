@@ -8,7 +8,7 @@
 
 | Item | Value |
 | --- | --- |
-| File | `RS6xxx_Production_Testing_Guide_V2.8.pdf` |
+| File | `RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf` |
 | Description | Production testing guide (EN) |
 | Category | NDA-restricted engineering resource |
 | Availability | On request via the official business channel |
@@ -34,7 +34,7 @@ See the full [partner resources index](../../../docs/PARTNER_RESOURCES.md) for a
 
 | 项目 | 内容 |
 | --- | --- |
-| 文件名 | `RS6xxx_Production_Testing_Guide_V2.8.pdf` |
+| 文件名 | `RS6xxx_Production_Testing_Guide_V2.8_20260924.pdf` |
 | 说明 | 量产测试指导手册（英文） |
 | 类别 | NDA 受控工程资料 |
 | 获取方式 | 通过官方商务渠道申请 |

@@ -30,8 +30,7 @@ RS6x_7x_mmWave_sdk_V2.1.3/
 │   │   ├── HostSample/              # MCU / Linux host examples
 │   │   └── USB Serial Driver/       # USB serial drivers
 │   └── 04_Image/                    # Pre-built firmware images
-├── Release_Notes.md                # Original official release notes
-└── filelist.txt                     # Archive directory listing
+└── Release_Notes.md                # Original official release notes
 ```
 
 ## How to use each part

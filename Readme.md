@@ -10,7 +10,9 @@
 
 Official Possumic mmWave radar SDK for RS6x / RS7x SoCs — documentation, host tools, firmware images and a clean, versioned release workflow.
 
-**[Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[Quick Start](docs/QUICK_START_EN.md)** · **[AI Possumate](#ai-possumate-en)** · **[CDK environment](docs/CDK_ENVIRONMENT_EN.md)** · [Release Notes](Release_Notes.md#english)
+| Get started | Resources |
+| --- | --- |
+| **[Download latest SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[Quick Start](docs/QUICK_START_EN.md)** · **[CDK environment](docs/CDK_ENVIRONMENT_EN.md)** | **[AI Possumate](#ai-possumate-en)** · [Release Notes](Release_Notes.md#english) · [Package layout](docs/PACKAGE_LAYOUT_EN.md) · [Partner resources](docs/PARTNER_RESOURCES.md) |
 
 ---
 
@@ -74,7 +76,9 @@ For details see [docs/CONFIDENTIAL_RESOURCES_EN.md](docs/CONFIDENTIAL_RESOURCES_
 
 正和微芯（Possumic）官方毫米波雷达 SDK：面向 RS6x / RS7x 系列芯片，提供文档、上位机工具、固件镜像和清晰的发版流程。
 
-**[下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[快速开始](docs/QUICK_START.md)** · **[AI Possumate](#ai-possumate-cn)** · **[CDK 开发环境](docs/CDK_ENVIRONMENT.md)** · [发布说明](Release_Notes.md)
+| 快速开始 | 参考资源 |
+| --- | --- |
+| **[下载最新版 SDK](https://github.com/possumic/RS6x_7x_mmWave_sdk/releases/latest)** · **[快速上手](docs/QUICK_START.md)** · **[CDK 开发环境](docs/CDK_ENVIRONMENT.md)** | **[AI Possumate](#ai-possumate-cn)** · [版本说明](Release_Notes.md#中文说明) · [包结构说明](docs/PACKAGE_LAYOUT.md) · [商务会员文件](docs/PARTNER_RESOURCES.md) |
 
 ### 当前版本
 

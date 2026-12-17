@@ -30,8 +30,7 @@ RS6x_7x_mmWave_sdk_V2.1.3/
 │   │   ├── HostSample/              # MCU / Linux 主机示例
 │   │   └── USB Serial Driver/       # 串口驱动
 │   └── 04_Image/                    # 预编译固件镜像
-├── Release_Notes.md                # 官方原始发布说明
-└── filelist.txt                     # 发布包目录清单
+└── Release_Notes.md                # 官方原始发布说明
 ```
 
 ## 各部分如何使用
