@@ -1,0 +1,15 @@
+*.pyc
+*.bak
+*.bk
+*/__pycache__/
+**/project/**/cdk*/.cache/
+**/project/**/cdk*/.cdk/
+**/project/**/cdk*/Lst/
+**/project/**/cdk*/Obj/
+**/project/**/cdk*/*.mk
+**/project/**/cdk*/*.bat
+**/project/**/cdk*/*.cdkws
+**/project/**/cdk*/output/
+**/libs/sys/*
+
+!**/project/**/cdk*/build.bat
