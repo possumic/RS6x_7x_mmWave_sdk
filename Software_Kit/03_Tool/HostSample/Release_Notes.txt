@@ -1,0 +1,63 @@
+Release Notes:
+=============
+----------------------------
+* HostSample_V1.0.2 *
+----------------------------
+Feature(EN):
+    * Added User-mode LinuxHost.
+
+Perf(EN):
+
+Fix(EN):
+
+Known BUGS(EN):
+    * When ESP32S3_HostDriver_c downloads firmware via UART/I2C,
+      there is a chance of failure. To recover, re-enter download mode
+      1–2 times.
+
+
+Feature(CN):
+    * 新增用户态 LinuxHost 。
+
+Perf(CN):
+
+Fix(CN):
+
+Known BUGS(CN):
+    * ESP32S3_HostDriver_c 使用 UART/I2C 下载固件时，有概率下载出错，
+      可重新进入下载模式 1~2 次以恢复。
+
+
+
+----------------------------
+* HostSample_V1.0.1 *
+----------------------------
+Feature(EN):
+    * Added Release_Notes.txt;
+    * Added ESP32S3_HostDriver_c;
+    * Added Linux_HostDriver_python/README.en.md;
+    * Removed Linux_HostDriver_python/README.pdf.
+
+Perf(EN):
+
+Fix(EN):
+
+Known BUGS(EN):
+    * When ESP32S3_HostDriver_c downloads firmware via UART/I2C,
+      there is a chance of failure. To recover, re-enter
+      download mode 1–2 times.
+
+
+Feature(CN):
+    * 新增 Release_Notes.txt；
+    * 新增 ESP32S3_HostDriver_c；
+    * 新增 Linux_HostDriver_python/README.en.md；
+    * 删除 Linux_HostDriver_python/README.pdf。
+
+Perf(CN):
+
+Fix(CN):
+
+Known BUGS(CN):
+    * ESP32S3_HostDriver_c 使用 UART/I2C 下载固件时，有概率下载出错，
+      可重新进入下载模式 1~2 次以恢复。

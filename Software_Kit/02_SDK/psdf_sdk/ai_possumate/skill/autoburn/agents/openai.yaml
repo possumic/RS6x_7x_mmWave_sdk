@@ -1,0 +1,4 @@
+interface:
+  display_name: "ai_possumate Autoburn"
+  short_description: "Build, flash, reset, and monitor mmWave via ai_possumate"
+  default_prompt: "Use $autoburn to discover the SDK environment and run the psmate build/burn workflow."

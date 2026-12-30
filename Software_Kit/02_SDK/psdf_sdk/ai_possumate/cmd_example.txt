@@ -1,0 +1,265 @@
+# cmd_example.txt
+
+执行日期：2026-09-20
+工作目录：`D:\RS6x_7x_SDK\RS6x_7x_mmWave_sdk_V2.1.2\Software_Kit\02_SDK\psdf_sdk`
+目标流程：6240 Tracking 固件，HIF=SPI，UART 烧录，SPI 进烧录与采集，复位使用 `0x13` BROM reset。
+
+本机硬件映射：
+
+- `COM1`：系统预留，不用于本次烧录。
+- `COM100` / `COM101`：`VID_1A86&PID_55DA`（CH341 类 USB 串口），不用于本次烧录。
+- `COM109`：`VID_1A86&PID_55DB&MI_00`（CH347T UART），用于本次 UART 烧录。
+- CH347T SPI：`VID_1A86&PID_55DB&MI_02`，用于 HIF 进烧录与 HIF 数据采集。
+
+## 1. 检查本机 COM 与 CH347T SPI
+
+```powershell
+[System.IO.Ports.SerialPort]::GetPortNames() | Sort-Object
+python hif_tools\hif_spi_collect.py --check
+```
+
+结果：识别到 `COM1`、`COM100`、`COM101`、`COM109`；CH347T SPI 可加载
+`HifMsgDataCollectionLib_V1.0.0.2.dll`，检测到 `Known host tools running: none`。
+
+## 2. 还原 Tracking 工程
+
+```powershell
+git restore -- project/mmwave/mmwave_application/Tracking
+git status --short -- project/mmwave/mmwave_application/Tracking
+```
+
+结果：Tracking 工程已还原，`git status` 无 Tracking 改动。
+
+## 3. 确认 6240 的 HIF 配置
+
+```powershell
+rg -n "CONFIG_HIF|CONFIG_HIF_PHY_TYPE" project/mmwave/common/radar_framework/inc/radar_framework_hif_config.h
+```
+
+结果：MRS6240_P2512_CPUF 公共配置为 `CONFIG_HIF = 1`、
+`CONFIG_HIF_PHY_TYPE = 4`，即 HIF SPI。本次用户明确要求 HIF 流程，Tracking 工程原生已是
+HIF SPI，不需要再往工程宏文件新增 Shell/HIF 功能。
+
+## 4. 编译 Tracking 固件
+
+```powershell
+cd D:\RS6x_7x_SDK\RS6x_7x_mmWave_sdk_V2.1.2\Software_Kit\02_SDK\psdf_sdk\project\mmwave\mmwave_application\Tracking\cdk_6240_cpuf
+D:\C-Sky\CDK\cdk-make.exe /w project.cdkws /p Tracking_MRS6240_P2512 /c psdf /d build /v
+```
+
+结果：编译退出码 `0`，输出镜像
+`project\mmwave\mmwave_application\Tracking\cdk_6240_cpuf\output\mrs6240_p2512.img`，
+大小 `274240` bytes，构建时间 `2026/9/20 11:08:55`。
+
+## 5. 通过 HIF SPI 下发进入烧录模式指令
+
+先打印将要发送的 HIF 帧，再实际发送：
+
+```powershell
+python hif_tools\hif_spi_enter_upgrade.py --print-command
+python hif_tools\hif_spi_enter_upgrade.py --check
+python hif_tools\hif_spi_enter_upgrade.py
+```
+
+发送内容：
+
+```text
+wake: 55 FF 55 FF
+upgrade command: A5 30 15 04 01 10 02 E8 FB FE EF
+```
+
+实际结果：首次发送和板离开 BROM 后的第二次发送均成功：
+`WakeupDevice: success`，`SendData(reboot-upgrade): 0 (success)`，
+已输出 `Upgrade-mode command sent; waiting for the device to enter BROM.`。
+
+## 6. 等待开发板进入 BROM 烧录模式
+
+```powershell
+Start-Sleep -Seconds 5
+```
+
+实际结果：已等待 5 秒，开发板应已进入 BROM 烧录模式。
+
+## 7. 使用本机 UART COM 烧录固件
+
+本次使用 `COM109`，`921600`，只做 UART 烧录，不自动复位，不自动进入模式：
+
+```powershell
+.\ai_possumate\psmate.cmd burn `
+  --project "D:\RS6x_7x_SDK\RS6x_7x_mmWave_sdk_V2.1.2\Software_Kit\02_SDK\psdf_sdk\project\mmwave\mmwave_application\Tracking" `
+  --config "D:\RS6x_7x_SDK\RS6x_7x_mmWave_sdk_V2.1.2\Software_Kit\02_SDK\psdf_sdk\project\mmwave\mmwave_application\Tracking\cdk_6240_cpuf" `
+  --port COM109 --baud 921600 `
+  --enter-mode none --no-auto-reset --no-download-finish-start --no-kill-before-start --read-back-check
+```
+
+说明：
+
+- 固件烧录仅使用 UART/COM 通道。
+- `--no-auto-reset` 与 `--no-download-finish-start` 保证烧录完成后不自动运行固件，
+  由下一步显式使用 `0x13` BROM reset。
+- `--no-kill-before-start` 不关闭本机其他串口工具进程。
+- 实际结果：第一次尝试 `COM109` 失败，`DownloadLib returned 15 (serial port abnormal)`，
+  原因是本机 `SecureCRT` 窗口标题为 `Serial-COM109 - SecureCRT`，已占用该串口。
+  按照“不自动关闭用户进程”的原则，未强制关闭 SecureCRT。
+- 实际结果：第二次尝试空闲的 `COM101` 失败，`DownloadLib returned 11 (baud rate sync timeout)`，
+  说明 `COM101` 不是当前雷达的 BROM 烧录串口。
+- 最终处理：用户授权后强制结束 `SecureCRT` 占用进程，`COM109` 恢复可打开；
+  随后通过 SPI 重新下发 upgrade 指令，再在 `COM109` 上重新烧录。
+- 最终结果：`SUCCESS: Download completed.`，`READ_BACK_CHECK_OK=1`，
+  `DownloadLib code=0x59`，`final_progress=95`。
+
+用户授权：用户明确回复“如果有占用 COM109，直接在权限内杀死使用他的进程，强行让他仅作烧录用途”。
+
+释放 `COM109` 的命令：
+
+```powershell
+Get-Process | Where-Object { $_.ProcessName -eq 'SecureCRT' -and $_.MainWindowTitle -match 'Serial-COM109' } | Stop-Process -Force
+[System.IO.Ports.SerialPort]::GetPortNames() | Sort-Object
+```
+
+## 8. 使用 DownloadLib ReBoot 复位
+
+本步骤通过内置 `reset` 模块调用 DownloadLib `ReBoot` 复位：
+不再使用写 SRAM（`0x20`）或 BROM 复位（`0x13`）指令。
+
+```powershell
+.\ai_possumate\psmate.cmd reset `
+  --port COM109 --baud 921600
+```
+
+预期关键输出：
+
+```text
+CONNECT_CODE=89
+RESET_CODE=89
+RESET_OK=1
+```
+
+## 9. 等待固件启动
+
+```powershell
+Start-Sleep -Seconds 5
+```
+
+## 10. 通过 HIF SPI 采集 10 秒数据
+
+```powershell
+python hif_tools\hif_spi_collect.py --check
+python hif_tools\hif_spi_collect.py --wake --wake-delay-ms 500 --duration 10 --out captures\tracking_spi_10s_v2 --tx 2 --rx 4 --rfft 256 --dfft 32
+```
+
+说明：获取 HIF 设备数据只使用 CH347T SPI 设备端口，不使用 `COM109` 串口。
+
+实际结果（当前需要断电重上电后重试）：
+
+```text
+60MHz 首次采集: messages=0 cubes=0 point_clouds=0 bytes=0 errors=0
+--wake 采集: WakeupDevice -> 0 (success), messages=0 bytes=0
+--wake --stop-radar --start-radar: StopRadar/StartRadar -> -3 (ack timeout), messages=0
+30MHz --wake --start-radar: StartRadar -> -3 (ack timeout), messages=0
+```
+
+排查结论：HIF 可被 ``WakeupDevice()`` 唤醒，但 upgrade/StopRadar/StartRadar 的 ACK
+全部超时，SPI 无任何 HIF 上报；`COM109` 探测为 `CONNECT_CODE=11`，板既不在 BROM，
+应用 HIF 也不应答，需要硬件断电重上电恢复。
+
+## 11. 将采集数据转存为文档/表格文件
+
+找到最新原始 bin：
+
+```powershell
+Get-ChildItem captures\tracking_spi_10s_v2 -Recurse -Filter *.bin | Sort-Object LastWriteTime -Descending | Select-Object -First 1 FullName
+```
+
+解析转存：
+
+```powershell
+python hif_tools\parse_hif_datacube.py --input <最新原始.bin路径> --out captures\tracking_spi_10s_v2\parsed
+```
+
+预期输出：
+
+```text
+parsed/manifest_frames.csv
+parsed/manifest_messages.csv
+parsed/manifest_datacube.csv
+parsed/summary.json
+parsed/messages/*
+parsed/datacube/*
+```
+
+实际结果：因当前 SPI 会话未采集到有效原始数据，解析尚未执行；恢复后的有效采集完成后再执行。
+
+## 12. 断电重上电后的恢复命令
+
+等待 6240 板断电重上电并启动完成后，继续执行：
+
+```powershell
+Start-Sleep -Seconds 10
+python hif_tools\hif_spi_enter_upgrade.py --wake-retries 5 --wake-delay-ms 1000
+.\ai_possumate\psmate.cmd reset --port COM109 --baud 921600
+python hif_tools\hif_spi_collect.py --wake --wake-delay-ms 500 --duration 10 --out captures\tracking_spi_10s_v2 --tx 2 --rx 4 --rfft 256 --dfft 32
+```
+
+采集成功后再执行步骤 11 的查找和 `parse_hif_datacube.py` 转存。
+
+## 13. 通道归属规则（跨环境生效）
+
+先检查工程 `CONFIG_HIF_PHY_TYPE`：`1`=HIF UART、`2`=HIF I2C、`4`=HIF SPI。工程为 `4` 时，HIF 进烧录默认使用本地 CH347 SPI；如果 SPI 不可用或失败，先回读工程实际宏并确认，再切换其它 HIF PHY。
+
+- `COMx`：
+  - 烧录固件（仅 UART 模式）。
+  - 使用 Shell 进入 upgrade 烧录模式；此时进烧录、烧录、复位、监控全程使用 `COMx`。
+  - 使用 DownloadLib `ReBoot` 复位固件（`psmate reset --port COMx --baud 921600`）。
+  - 串口监控。
+- PC 的 SPI 设备端口/接口（例如 CH347T SPI）：
+  - 使用 HIF SPI 模式进入 upgrade 烧录模式。
+  - 获取 HIF 设备数据。
+  - 将 HIF 数据转存为文档/表格文件。
+进入 upgrade 烧录模式后，烧录、复位、监控统一切回开发板对应的 `COMx`；HIF 流程不得误用 `COMx`，换环境后重新枚举 `COMx` 和 SPI 设备，不允许混用通道。
+
+## 14. 编译 Posture 6240 固件（2026-09-21）
+
+目标工程：`project\mmwave\mmwave_application\Posture`
+目标 CDK 目录：`project\mmwave\mmwave_application\Posture\cdk_6240_cpuf`
+
+本步骤只编译固件，不进入烧录、不执行复位、不触发 SPI 数据采集。
+
+```powershell
+$root = (Resolve-Path .).Path
+$project = Join-Path $root 'project\mmwave\mmwave_application\Posture'
+$config  = Join-Path $project 'cdk_6240_cpuf'
+.\ai_possumate\psmate.cmd --cdk 'D:\C-Sky\CDK\cdk-make.exe' build `
+  --project $project --config $config `
+  --skip-prepare --no-exclude-on-error
+```
+
+实际结果：`BUILD_OK=1`，输出镜像
+`project\mmwave\mmwave_application\Posture\cdk_6240_cpuf\output\mrs6240_p2512.img`，
+大小 `290624` bytes，构建时间 `2026/9/21 10:31:58`，
+`SHA256=A23C838178118AAFBCB4835859A6DDC5755BE00ACD440C7F2BEAD90CAFF1C1C1`。
+
+编译配置已确认包含：`CONFIG_HIF=1`、`CONFIG_HIF_PHY_TYPE=4`、
+`CONFIG_SHELL=1`、`CONFIG_SYS_SHELL=1`，本次未修改工程宏文件。
+
+## 15. 修正 CDK ReBuild 未真正清理 Obj 的问题（2026-09-21）
+
+原因：本工程生成的 `cdkws.mk` 中 `clean` 目标为空，直接使用
+`/d rebuild` 不会删除 `Obj`，因此未修改的源文件仍会被 `make` 跳过。
+
+修正后的强制全量重编流程：
+
+```powershell
+$cdkDir = 'D:\RS6x_7x_SDK\RS6x_7x_mmWave_sdk_V2.1.2\Software_Kit\02_SDK\psdf_sdk\project\mmwave\mmwave_application\Posture\cdk_6240_cpuf'
+$objDir = Join-Path $cdkDir 'Obj'
+
+Remove-Item -LiteralPath $objDir -Recurse -Force
+
+& 'D:\C-Sky\CDK\cdk-make.exe' /w (Join-Path $cdkDir 'project.cdkws') /p Posture_MRS6240_P2512 /c psdf /d build /v
+```
+
+实际结果：删除 `Obj` 内 `299` 个旧文件，重新编译后生成 `143` 个 `.o`，
+全部时间戳为 `2026/9/21 14:56:44` 之后；镜像
+`project\mmwave\mmwave_application\Posture\cdk_6240_cpuf\output\mrs6240_p2512.img`
+更新时间为 `2026/9/21 14:57:04`，
+`SHA256=B214E219944EF26D88BA966091E8C395D9AA4A849A63ED05CC22BF5D108401AB`。
